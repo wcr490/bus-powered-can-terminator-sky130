@@ -12,7 +12,7 @@ A standalone, bus-powered 130-nm CMOS Controller Area Network (CAN) terminator t
 
 | Metric | Value | Condition |
 | :--- | :--- | :--- |
-| Port impedance $\operatorname{Re}\{Z(f)\}$ | 109.8–128.6 Ω (≥ 104.3 Ω loaded) | 1 kHz–20 MHz, 105 full-RC PVT/state points |
+| Port impedance Re{*Z*(*f*)} | 109.8–128.6 Ω (≥ 104.3 Ω loaded) | 1 kHz–20 MHz, 105 full-RC PVT/state points |
 | Net stored power | 2.12 mW (2.17 mW gross, 48.5% branch eff.) | 2 V dominant, $V_S = 1.18$ V ($1.70\times$ net / $1.74\times$ gross vs. load-compatible passive) |
 | Cold-start / continuous-silence hold | 79.0 ms / 3.54 ms | Empty 4.7 µF store, 1 Mbit/s, 3.8% min dominant share |
 | Blind weak-line grading | 17 / 18 graded correctly (6 ungraded) | 24 random post-freeze weak lines across 3 transceivers, 2–25 m cables |
