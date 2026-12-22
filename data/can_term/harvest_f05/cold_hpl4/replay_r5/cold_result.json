@@ -1,0 +1,181 @@
+{
+  "files": {
+    "research/can_term/harvest_f05/cold_hpl4/replay_r5/heartbeat/run9/result.json": "e930975caee4d726af5728daf10d7f814f777fc4576810af6c9a4689f89d6028",
+    "research/can_term/harvest_f05/cold_hpl4/replay_r5/heartbeat/run9/rail.tsv": "7b9a5f0b7a12e1a215da070a8b39911a20c3fb2f91995de99c83e163af9d3134",
+    "research/can_term/harvest_f05/cold_hpl4/replay_r5/heartbeat/run9/energy.tsv": "3665cbaa661a560fbed0917bd79a87c3c9dbbc07a7e6b0744402f0f70cf26fa1",
+    "research/can_term/harvest_f05/cold_hpl4/replay_r5/heartbeat/run9/controls.tsv": "5b297e2b2b583c9c921a6cd60494f0af11f62bb17b27e6ae448a8d5d82bd9810",
+    "research/can_term/harvest_f05/cold_hpl4/replay_r5/heartbeat/run9/reader.log": "848a91cc2c8c203b1d8a16115951ace92821fd13bfa0d7ee4930bfe681936afc",
+    "research/can_term/harvest_f05/cold_hpl4/replay_r5/heartbeat/run9/contract.json": "e4c7737a82ab89167eddcc033741c24e563d777c5827d7141f1df08ad05fb284",
+    "research/can_term/harvest_f05/cold_hpl4/replay_r5/heartbeat/run9/closure.json": "93f11eaa381b0a7f45ff112624dc27de21325d71db98b35d3a06e81b2c3d13d1",
+    "research/can_term/harvest_f05/cold_hpl4/replay_r5/heartbeat/run8/physical_feedback.json": "cce32c28a4c1224c411f682b9e35426a18664bc4c044150f45c670a709545d08",
+    "research/can_term/complementary08_quiet_application/history/extended_weak/contract.json": "2c31ed3305c961b824168057482ca1dd47a13a478c8c8396e7b067658887dcad"
+  },
+  "simulation_ms": 1850.0000000000002,
+  "CAN_frames": 3390,
+  "CAN_payload_bytes": 3660,
+  "target_PDO": 45,
+  "fixed_rail_at_start_V": [
+    0.0,
+    0.0
+  ],
+  "weak_injected": 9,
+  "weak_with_expected_external_grade": 8,
+  "missing_weak": [
+    {
+      "index": 22,
+      "sof_us": 1520275,
+      "whole_frame_powered": false,
+      "report_code": null
+    }
+  ],
+  "first_grant_ms": 79.03999999999999,
+  "external": {
+    "complete": 40,
+    "partial": 0,
+    "packet_stream_sha256": "472d890268b5968d066b0a43febd25bcece15383dc672fc61cecf39061a36832"
+  },
+  "actual_wire_bytes": 880,
+  "delivered_classes": {
+    "normal_0": 32,
+    "weak_1": 8
+  },
+  "wrong_normal": [],
+  "gate_attempts": 24,
+  "modes": {
+    "charging": 24
+  },
+  "receiver_checked_changed_uncertain": [
+    32,
+    0,
+    0
+  ],
+  "physically_armed_PDOs": 8,
+  "transistor_warning_codes": [
+    "SPECTRE-16266",
+    "SPECTRE-16780"
+  ],
+  "samples": 16,
+  "returned": 16,
+  "unknown_physical_samples": 0,
+  "stable_receiver_pin_check": {
+    "counts": {
+      "total_settled": 2356,
+      "outside": 0,
+      "bracket_uncertain": 0,
+      "definite": 2356,
+      "differing": 0,
+      "differing_while_loading": 0,
+      "differing_while_armed": 0
+    },
+    "first_differences": []
+  },
+  "modeled_port_outside_at_eval": 0,
+  "power_task_uW": {
+    "bins": 1531,
+    "mean": 29.014321678827034,
+    "maximum": 31.074372890801577
+  },
+  "reservoir_energy_residual_J": 1.05048178e-12,
+  "comparison": {
+    "reference_complete": 40,
+    "reference_injected": 9,
+    "missing_from_new": [],
+    "additional_in_new": [],
+    "altered_signal_class_or_payload": [],
+    "identical_external_records": 40,
+    "grant_change_us": 4506.499999999996,
+    "displaced_nJ": [
+      3.545925,
+      0.000564078295
+    ]
+  },
+  "heartbeat": {
+    "heartbeat_only_s": 1.2,
+    "only_heartbeat_inputs": 2400,
+    "continuous_first_grant_to_first_application": true,
+    "powered_heartbeat_1ms_bins": 1120,
+    "rail_under_heartbeat_V": [
+      1.296738467681,
+      1.318297918168
+    ],
+    "all_stop_ms": 100,
+    "hold_after_stop_ms": 3.5432662560000003,
+    "restart_delay_ms": 44.542266256000005,
+    "reports_before_and_after_restart": [
+      20,
+      20
+    ]
+  },
+  "checks": {
+    "empty_to_read": true,
+    "no_partial": true,
+    "correct_polarity": true,
+    "baseline_service_preserved": true,
+    "healthy_frames_never_armed": true,
+    "every_supported_physical_return_used": true,
+    "all_remaining_apertures_proved_discarded": true,
+    "both_storage_states_exercised": false
+  },
+  "subject": "6a68ab87d695e0b56fbf6a2927a87db240f5654a50b13bf95c4afb7f1ff10fd3",
+  "final_run": "research/can_term/harvest_f05/cold_hpl4/replay_r5/heartbeat/run9",
+  "timing": {
+    "first_grant_ms": 79.04,
+    "first_packet_ms": 1201.856,
+    "powered_minimum_in_complete_ms_V": 1.253293688052,
+    "hold_after_stop_ms": 3.5432662560000003,
+    "restart_to_grant_ms": 44.542266256000005,
+    "restart_to_first_CRC_ms": 51.856,
+    "grant_to_first_CRC_after_restart_ms": 7.313733744
+  },
+  "supply": {
+    "first_grant_ms": 79.04,
+    "transitions": 4,
+    "grants": 2,
+    "withdrawals": 2,
+    "granted_fraction_after_first_grant": 0.8659107657959525,
+    "complete": 40,
+    "partial": 0,
+    "invalid_reads": [],
+    "delivered_by_class": {
+      "normal_0": 32,
+      "weak_1": 8
+    },
+    "first_complete_packet_ms": 1201.856
+  },
+  "errors": [],
+  "can_term": {
+    "first_grant_ms": 76.045,
+    "first_packet_ms": 1201.856,
+    "powered_minimum_in_complete_ms_V": 1.232064269606,
+    "hold_after_stop_ms": 5.204518653,
+    "restart_to_grant_ms": 41.538018653,
+    "restart_to_first_CRC_ms": 51.856,
+    "grant_to_first_CRC_after_restart_ms": 10.317981347
+  },
+  "can_term": "research/can_term/can_term/heartbeat/run1",
+  "can_term": true,
+  "can_term": {
+    "normal_0": 32,
+    "weak_1": 8
+  },
+  "can_term": {
+    "complete": 40,
+    "partial": 0,
+    "packet_stream_sha256": "472d890268b5968d066b0a43febd25bcece15383dc672fc61cecf39061a36832"
+  },
+  "can_term": {
+    "first_grant_ms": 76.045,
+    "transitions": 4,
+    "grants": 2,
+    "withdrawals": 2,
+    "granted_fraction_after_first_grant": 0.8697111242032634,
+    "complete": 40,
+    "partial": 0,
+    "invalid_reads": [],
+    "delivered_by_class": {
+      "normal_0": 32,
+      "weak_1": 8
+    },
+    "first_complete_packet_ms": 1201.856
+  }
+}

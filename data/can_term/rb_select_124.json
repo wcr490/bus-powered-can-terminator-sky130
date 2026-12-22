@@ -1,0 +1,450 @@
+{
+ "method": "Board resistor RBASE chosen for ISO 11898-2 (100-130 ohm): checks on fix_03 with only RBASE changed.\nProtocol: research/can_term/can_term/protocol.md, amendment 3 (pass rules written before the runs).\n\n  held   14 held decks (TT 27 and -40 C, fix_03): the terminal include is the only change. Resistance from DC (dominant) and\n         Re Z over the 437 AC points; the other original gates are re-evaluated by tools/analyze_held as in held150.\n  ports  tools/can_term/can_term.py decks with the fix_03 terminal, RBASE changed, same line faults\n         -> research/can_term/rb<R>_boards.json (also run at 133.108 to separate terminal version from resistor)\n  votes  nominal votes of the extracted final cell at these ports (tools/can_term/postlayout.py, tag suffix _rb<R>)\nEach run takes .runtime/heavy.lock, so the sizing queue and these runs alternate; only one runs at a time.\nusage: rb_select.py <R_ohm> held|ports|votes|summary   -> research/can_term/rb_select_<R>.json",
+ "RBASE_ohm": 124.0,
+ "held": {
+  "tt27_unpowered_recessive": {
+   "Rdc": null,
+   "ReZ": [
+    114.05902466286638,
+    122.23250237506247
+   ],
+   "Z_1kHz": 122.23250237506247,
+   "error_percent": {
+    "1MHz": 4.083306826823066,
+    "5MHz": 5.273729437300178,
+    "10MHz": 5.746952459341539,
+    "20MHz": 6.9844060870402735
+   },
+   "failed": [
+    "reviewed native warnings"
+   ],
+   "net_held_W": -0.0,
+   "REF_V": 1.3021586939755874e-80,
+   "PD_A": 7.590324871333648e-76
+  },
+  "tt27_quiet_normal": {
+   "Rdc": null,
+   "ReZ": [
+    113.55465151198565,
+    122.23056009927998
+   ],
+   "Z_1kHz": 122.23056009927998,
+   "error_percent": {
+    "1MHz": 4.113637342180997,
+    "5MHz": 5.378856947471636,
+    "10MHz": 6.01194197216994,
+    "20MHz": 7.50322461803246
+   },
+   "failed": [
+    "reviewed native warnings"
+   ],
+   "net_held_W": -5.3500305584317554e-05,
+   "REF_V": 0.493232091264708,
+   "PD_A": 3.236382935799693e-07
+  },
+  "tt27_quiet_full": {
+   "Rdc": null,
+   "ReZ": [
+    112.91835439088072,
+    122.23250236707183
+   ],
+   "Z_1kHz": 122.23250236707183,
+   "error_percent": {
+    "1MHz": 4.154713807192884,
+    "5MHz": 5.515921658844766,
+    "10MHz": 6.390156419997531,
+    "20MHz": 8.557580093055485
+   },
+   "failed": [
+    "reviewed native warnings"
+   ],
+   "net_held_W": -7.300291706664406e-05,
+   "REF_V": 0.4926705957181347,
+   "PD_A": 5.639397138707471e-14
+  },
+  "tt27_empty_dominant": {
+   "Rdc": 109.25009358401633,
+   "ReZ": [
+    107.83344080413649,
+    109.57127848899007
+   ],
+   "Z_1kHz": 108.6324800118664,
+   "error_percent": {
+    "1MHz": 9.472933545491419,
+    "5MHz": 9.903308126427584,
+    "10MHz": 10.284760709256297,
+    "20MHz": 10.33605752574266
+   },
+   "failed": [
+    "complex termination error",
+    "reviewed native warnings"
+   ],
+   "net_held_W": 0.0,
+   "REF_V": 5.270016412844969e-09,
+   "PD_A": 0.001864155578538768
+  },
+  "tt27_low_reserve_dominant": {
+   "Rdc": 109.28021142236017,
+   "ReZ": [
+    107.03033517076018,
+    109.28056664622267
+   ],
+   "Z_1kHz": 108.59767817700153,
+   "error_percent": {
+    "1MHz": 9.501935620750288,
+    "5MHz": 10.642672114010775,
+    "10MHz": 10.937401957095684,
+    "20MHz": 10.94706696578583
+   },
+   "failed": [
+    "complex termination error",
+    "reviewed native warnings"
+   ],
+   "net_held_W": 0.0014601285491847753,
+   "REF_V": 0.6005821506096728,
+   "PD_A": 0.001858963105784916
+  },
+  "tt27_harvesting": {
+   "Rdc": 109.30209245129804,
+   "ReZ": [
+    105.35292452191723,
+    108.87998507835316
+   ],
+   "Z_1kHz": 108.54003879131213,
+   "error_percent": {
+    "1MHz": 9.549967780995464,
+    "5MHz": 12.09490483398926,
+    "10MHz": 12.313633099805902,
+    "20MHz": 12.314956167300025
+   },
+   "failed": [
+    "complex termination error",
+    "reviewed native warnings"
+   ],
+   "net_held_W": 0.002136008631942093,
+   "REF_V": 0.49323209655282196,
+   "PD_A": 0.001855192497200875
+  },
+  "tt27_full_dominant": {
+   "Rdc": 109.29843217080665,
+   "ReZ": [
+    108.18136598793441,
+    110.04863916017213
+   ],
+   "Z_1kHz": 108.68584678550782,
+   "error_percent": {
+    "1MHz": 9.428461567122145,
+    "5MHz": 9.473170011621448,
+    "10MHz": 9.970747121514792,
+    "20MHz": 10.350920261987403
+   },
+   "failed": [
+    "complex termination error",
+    "reviewed native warnings"
+   ],
+   "net_held_W": -7.279702460918787e-05,
+   "REF_V": 0.49267062168871334,
+   "PD_A": 0.001855887364720953
+  },
+  "ttm40_unpowered_recessive": {
+   "Rdc": null,
+   "ReZ": [
+    114.56739661144324,
+    122.75707389359411
+   ],
+   "Z_1kHz": 122.75707389359411,
+   "error_percent": {
+    "1MHz": 4.0242281821855155,
+    "5MHz": 4.942223435835792,
+    "10MHz": 5.317252509377448,
+    "20MHz": 6.39699528574041
+   },
+   "failed": [
+    "reviewed native warnings"
+   ],
+   "net_held_W": -0.0,
+   "REF_V": 4.800869773003301e-100,
+   "PD_A": 4.482349334148679e-94
+  },
+  "ttm40_quiet_normal": {
+   "Rdc": null,
+   "ReZ": [
+    114.22598777567111,
+    122.75360804599097
+   ],
+   "Z_1kHz": 122.75360804599097,
+   "error_percent": {
+    "1MHz": 4.062101524283391,
+    "5MHz": 5.065752516444362,
+    "10MHz": 5.589087462974474,
+    "20MHz": 6.808505296915213
+   },
+   "failed": [
+    "reviewed native warnings"
+   ],
+   "net_held_W": -5.076467900835791e-05,
+   "REF_V": 0.49356030990337585,
+   "PD_A": 1.992098129262805e-07
+  },
+  "ttm40_quiet_full": {
+   "Rdc": null,
+   "ReZ": [
+    113.5258401400439,
+    122.7570738856829
+   ],
+   "Z_1kHz": 122.7570738856829,
+   "error_percent": {
+    "1MHz": 4.110322211931834,
+    "5MHz": 5.2074116562890245,
+    "10MHz": 5.995790004109521,
+    "20MHz": 8.023633090125326
+   },
+   "failed": [
+    "reviewed native warnings"
+   ],
+   "net_held_W": -6.979459388268919e-05,
+   "REF_V": 0.49218390448199734,
+   "PD_A": 4.286481453719821e-14
+  },
+  "ttm40_empty_dominant": {
+   "Rdc": 109.24081447587382,
+   "ReZ": [
+    107.5537946236087,
+    109.40792011953462
+   ],
+   "Z_1kHz": 108.65030247640419,
+   "error_percent": {
+    "1MHz": 9.458081485486696,
+    "5MHz": 10.082829519137391,
+    "10MHz": 10.51576789107044,
+    "20MHz": 10.553837421733725
+   },
+   "failed": [
+    "complex termination error",
+    "reviewed native warnings"
+   ],
+   "net_held_W": 0.0,
+   "REF_V": 3.5623551383062724e-09,
+   "PD_A": 0.001918117258578895
+  },
+  "ttm40_low_reserve_dominant": {
+   "Rdc": 109.2670251023731,
+   "ReZ": [
+    106.61188966433075,
+    109.1324156605613
+   ],
+   "Z_1kHz": 108.61466341323799,
+   "error_percent": {
+    "1MHz": 9.487780922994288,
+    "5MHz": 10.967413713580347,
+    "10MHz": 11.277647749024075,
+    "20MHz": 11.27823701242812
+   },
+   "failed": [
+    "complex termination error",
+    "reviewed native warnings"
+   ],
+   "net_held_W": 0.0015070669206276649,
+   "REF_V": 0.4755138448701628,
+   "PD_A": 0.001913606128227602
+  },
+  "ttm40_harvesting": {
+   "Rdc": 109.28864233067796,
+   "ReZ": [
+    103.44788268355586,
+    108.62805994979976
+   ],
+   "Z_1kHz": 108.52613904331778,
+   "error_percent": {
+    "1MHz": 9.956008273288315,
+    "5MHz": 13.739259072744279,
+    "10MHz": 13.874756554222387,
+    "20MHz": 13.874756554222387
+   },
+   "failed": [
+    "complex termination error",
+    "reviewed native warnings"
+   ],
+   "net_held_W": 0.0022031372304704027,
+   "REF_V": 0.4935603135008024,
+   "PD_A": 0.001909887200578641
+  },
+  "ttm40_full_dominant": {
+   "Rdc": 109.28637216405598,
+   "ReZ": [
+    108.02398031534982,
+    109.89079543741704
+   ],
+   "Z_1kHz": 108.70557744510499,
+   "error_percent": {
+    "1MHz": 9.41201987591074,
+    "5MHz": 9.533670866533859,
+    "10MHz": 10.090462761420563,
+    "20MHz": 10.459941296165237
+   },
+   "failed": [
+    "complex termination error",
+    "reviewed native warnings"
+   ],
+   "net_held_W": -6.958750420849811e-05,
+   "REF_V": 0.4921839249874998,
+   "PD_A": 0.001910333714032003
+  }
+ },
+ "votes": {
+  "fs-40 full128 high": {
+   "grade": "middle",
+   "ok": false,
+   "weakest_mV": -7.252577421397621,
+   "lp_ln_mV": [
+    43.603134153694214,
+    7.252577421397621
+   ],
+   "rz": 33.53361697472029,
+   "open_V": 1.142430908589019,
+   "drop_mV": [
+    13.131189522797238,
+    13.131199536527527
+   ],
+   "source": "research/can_term/a/postlayout/pl_pex_final_fsm40_rcr_full128_none_high_rb124.json"
+  },
+  "tt-40 full128 high": {
+   "grade": "high",
+   "ok": true,
+   "weakest_mV": 14.240426039243914,
+   "lp_ln_mV": [
+    70.365393840927,
+    -14.240426039243914
+   ],
+   "rz": 33.11611325429056,
+   "open_V": 1.156864930899519,
+   "drop_mV": [
+    14.05638296692624,
+    14.056408544856236
+   ],
+   "source": "research/can_term/a/postlayout/pl_pex_final_ttm40_rcr_full128_none_high_rb124.json"
+  },
+  "ss-40 down124 high": {
+   "grade": "high",
+   "ok": true,
+   "weakest_mV": 6.714677267821045,
+   "lp_ln_mV": [
+    51.219401519612575,
+    -6.714677267821045
+   ],
+   "rz": 34.87513547034931,
+   "open_V": 1.167926136995816,
+   "drop_mV": [
+    13.841561043393735,
+    13.841573490721126
+   ],
+   "source": "research/can_term/a/postlayout/pl_pex_final_ssm40_rcr_down124_none_high_rb124.json"
+  },
+  "ff85 full128 low": {
+   "grade": "low",
+   "ok": true,
+   "weakest_mV": 13.563308490134762,
+   "lp_ln_mV": [
+    -13.563308490134762,
+    49.045008388844515
+   ],
+   "rz": 18.46712982409635,
+   "open_V": 1.221643724277158,
+   "drop_mV": [
+    9.709404372908903,
+    9.709422768536369
+   ],
+   "source": "research/can_term/a/postlayout/pl_pex_final_ff85_rcr_full128_none_low_rb124.json"
+  },
+  "tt27 full128 high": {
+   "grade": "high",
+   "ok": true,
+   "weakest_mV": 30.61513603526933,
+   "lp_ln_mV": [
+    75.79921200522432,
+    -30.61513603526933
+   ],
+   "rz": 33.11020764764065,
+   "open_V": 1.139576537291618,
+   "drop_mV": [
+    14.930457315287526,
+    14.930486188136749
+   ],
+   "source": "research/can_term/a/postlayout/pl_pex_final_tt27_rcr_full128_down124_none_rb124.json"
+  },
+  "tt27 down124 high": {
+   "grade": "high",
+   "ok": true,
+   "weakest_mV": 27.72798160345924,
+   "lp_ln_mV": [
+    74.34395125486436,
+    -27.72798160345924
+   ],
+   "rz": 33.11755360656913,
+   "open_V": 1.1396011815894582,
+   "drop_mV": [
+    14.770063628890329,
+    14.770091011866882
+   ],
+   "source": "research/can_term/a/postlayout/pl_pex_final_tt27_rcr_full128_down124_none_rb124.json"
+  },
+  "tt27 full128 low": {
+   "grade": "low",
+   "ok": true,
+   "weakest_mV": 31.35229825058905,
+   "lp_ln_mV": [
+    -31.35229825058905,
+    92.18531510511684
+   ],
+   "rz": 17.720223426046246,
+   "open_V": 1.233882133850606,
+   "drop_mV": [
+    8.688084592666678,
+    8.688100466688997
+   ],
+   "source": "research/can_term/a/postlayout/pl_pex_final_tt27_rcr_full128_down124_none_rb124.json"
+  },
+  "tt27 down124 low": {
+   "grade": "low",
+   "ok": true,
+   "weakest_mV": 33.7791799787196,
+   "lp_ln_mV": [
+    -33.7791799787196,
+    91.68453031338197
+   ],
+   "rz": 17.72381179260862,
+   "open_V": 1.233911562444543,
+   "drop_mV": [
+    8.58807155599628,
+    8.588086329553546
+   ],
+   "source": "research/can_term/a/postlayout/pl_pex_final_tt27_rcr_full128_down124_none_rb124.json"
+  }
+ },
+ "votes_pass": false,
+ "plain_120_same_package_error_percent": {
+  "1MHz": 1.193082941076658,
+  "5MHz": 3.9403476476521337,
+  "20MHz": 15.65703015341513
+ },
+ "verdict": false,
+ "held_pass": {
+  "all": true,
+  "states": {
+   "tt27_unpowered_recessive": true,
+   "tt27_quiet_normal": true,
+   "tt27_quiet_full": true,
+   "tt27_empty_dominant": true,
+   "tt27_low_reserve_dominant": true,
+   "tt27_harvesting": true,
+   "tt27_full_dominant": true,
+   "ttm40_unpowered_recessive": true,
+   "ttm40_quiet_normal": true,
+   "ttm40_quiet_full": true,
+   "ttm40_empty_dominant": true,
+   "ttm40_low_reserve_dominant": true,
+   "ttm40_harvesting": true,
+   "ttm40_full_dominant": true
+  }
+ }
+}

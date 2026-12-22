@@ -1,0 +1,136 @@
+{
+  "status": "PASS_FINITE_CONTRACT",
+  "results": [
+    {
+      "job": {
+        "id": "hpl4_rcs_goff_ff85_harvesting",
+        "input": "cadence/can_term/harvest_f05_pl/hpl4_rcs_goff_ff85_harvesting/input.scs",
+        "input_sha256": "a47639bdba19e1b6a606563eead6015b1dd1cf4b0c833bcbfd64f98c419a2dfe",
+        "work": "validation/runs/can_term"
+      },
+      "status": "PASS",
+      "state": {
+        "name": "harvesting",
+        "input_V": 2.0,
+        "store_V": 1.18,
+        "full_expected": false
+      },
+      "corner": "ff",
+      "temperature_C": 85.0,
+      "checks": [
+        {
+          "name": "completed without solver/read-in errors",
+          "actual": 0,
+          "limit": 0,
+          "pass": true
+        },
+        {
+          "name": "reviewed warning types",
+          "actual": [
+            "CMI-2362",
+            "CMI-2639",
+            "SPECTRE-16518"
+          ],
+          "limit": [
+            "CMI-2362",
+            "CMI-2639",
+            "SFE-1817",
+            "SPECTRE-16518"
+          ],
+          "pass": true
+        },
+        {
+          "name": "437 AC samples",
+          "actual": 437,
+          "limit": 437,
+          "pass": true
+        },
+        {
+          "name": "DC and Re Z (1 kHz-20 MHz) inside 100-130 ohm",
+          "actual": [
+            113.26926761120586,
+            114.87765368395165
+          ],
+          "limit": [
+            100,
+            130
+          ],
+          "pass": true
+        },
+        {
+          "name": "Re Z with the 2.1 kOhm test load >= 100 ohm",
+          "actual": 107.4724460905265,
+          "limit": 100,
+          "pass": true
+        },
+        {
+          "name": "input target",
+          "actual": 0.0,
+          "limit": 1e-06,
+          "pass": true
+        },
+        {
+          "name": "STORE target",
+          "actual": 2.220446049250313e-16,
+          "limit": 1e-06,
+          "pass": true
+        },
+        {
+          "name": "settled FULL logic",
+          "actual": 0.0004594202152605354,
+          "limit": ">=0.8*STORE if FULL; otherwise abs<=min(0.3,0.1*STORE), empty<=0.3",
+          "pass": true
+        },
+        {
+          "name": "regulated reference",
+          "actual": 0.4925015498378771,
+          "limit": [
+            0.48,
+            0.52
+          ],
+          "pass": true
+        }
+      ],
+      "iso_11898_2": {
+        "R_DC_ohm": 113.84713235963441,
+        "R_1kHz_ohm": 113.26926820092532,
+        "ReZ_min_ohm": 113.26926761120586,
+        "ReZ_max_ohm": 114.87765368395165,
+        "ReZ_min_Hz": 4265.795188015927,
+        "ReZ_loaded_min_ohm": 107.4724460905265,
+        "ReZ_loaded_min_Hz": 4265.795188015927,
+        "complex_error_percent": {
+          "1MHz": 5.608948032876345,
+          "5MHz": 5.608948032876345,
+          "10MHz": 5.608948032876345,
+          "20MHz": 6.5452804469964185
+        }
+      },
+      "metrics": {
+        "input_W": 0.03513483314945786,
+        "net_held_STORE_W": 0.0020695651445814976,
+        "rectifier_to_STORE_W": 0.0021256688772611824,
+        "frontend_at_STORE_W": 2.646424053478084e-05,
+        "FULL_V": 0.0004594202152605354,
+        "REF_V": 0.4925015498378771,
+        "GATE_V": 0.8996814913576592,
+        "OP1_V": 0.8996814913576592,
+        "PD_A": 0.001801419038591022,
+        "DUMP_A": 4.583254829710094e-09,
+        "LOCAL_V": 1.1799999879365648,
+        "UVS_V": 0.10542911723903992
+      },
+      "warning_codes": [
+        "CMI-2362",
+        "CMI-2639",
+        "SPECTRE-16518"
+      ]
+    }
+  ],
+  "source_hashes_unchanged": true,
+  "new_native_calls": 1,
+  "cancelled": [],
+  "comparison": {},
+  "analysis_exception": null,
+  "full_system_qualified": false
+}

@@ -1,0 +1,23 @@
+{
+ "method": "Board resistor RBASE chosen for ISO 11898-2 (100-130 ohm): checks on fix_03 with only RBASE changed.\nProtocol: research/can_term/can_term/protocol.md, amendment 3 (pass rules written before the runs).\n\n  held   14 held decks (TT 27 and -40 C, fix_03): the terminal include is the only change. Resistance from DC (dominant) and\n         Re Z over the 437 AC points; the other original gates are re-evaluated by tools/analyze_held as in held150.\n  ports  tools/can_term/can_term.py decks with the fix_03 terminal, RBASE changed, same line faults\n         -> research/can_term/rb<R>_boards.json (also run at 133.108 to separate terminal version from resistor)\n  votes  nominal votes of the extracted final cell at these ports (tools/can_term/postlayout.py, tag suffix _rb<R>)\nEach run takes .runtime/heavy.lock, so the sizing queue and these runs alternate; only one runs at a time.\nusage: rb_select.py <R_ohm> held|ports|votes|summary   -> research/can_term/rb_select_<R>.json",
+ "RBASE_ohm": 127.0,
+ "votes": {
+  "fs-40 full128 high": {
+   "grade": "high",
+   "ok": true,
+   "weakest_mV": -2.5336106373210487,
+   "lp_ln_mV": [
+    48.23920164002815,
+    2.5336106373210487
+   ],
+   "rz": 33.91115137896919,
+   "open_V": 1.1498279061927899,
+   "drop_mV": [
+    13.355093898790749,
+    13.355104027848785
+   ],
+   "source": "research/can_term/a/postlayout/pl_pex_final_fsm40_rcr_full128_none_high_rb127.json"
+  }
+ },
+ "votes_pass": true
+}

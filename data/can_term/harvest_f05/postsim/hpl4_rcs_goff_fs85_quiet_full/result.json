@@ -1,0 +1,148 @@
+{
+  "status": "PASS_FINITE_CONTRACT",
+  "results": [
+    {
+      "job": {
+        "id": "hpl4_rcs_goff_fs85_quiet_full",
+        "input": "cadence/can_term/harvest_f05_pl/hpl4_rcs_goff_fs85_quiet_full/input.scs",
+        "input_sha256": "7db7d826346cd136ad0624b434164cf3791d9e9e58f0ed6e551119125a6babd3",
+        "work": "validation/runs/can_term"
+      },
+      "status": "PASS",
+      "state": {
+        "name": "quiet_full",
+        "input_V": 0.0,
+        "store_V": 1.4,
+        "full_expected": true
+      },
+      "corner": "fs",
+      "temperature_C": 85.0,
+      "checks": [
+        {
+          "name": "completed without solver/read-in errors",
+          "actual": 0,
+          "limit": 0,
+          "pass": true
+        },
+        {
+          "name": "reviewed warning types",
+          "actual": [
+            "CMI-2362",
+            "CMI-2639",
+            "SPECTRE-16518"
+          ],
+          "limit": [
+            "CMI-2362",
+            "CMI-2639",
+            "SFE-1817",
+            "SPECTRE-16518"
+          ],
+          "pass": true
+        },
+        {
+          "name": "437 AC samples",
+          "actual": 437,
+          "limit": 437,
+          "pass": true
+        },
+        {
+          "name": "DC and Re Z (1 kHz-20 MHz) inside 100-130 ohm",
+          "actual": [
+            118.0443555618574,
+            127.55817820312619
+          ],
+          "limit": [
+            100,
+            130
+          ],
+          "pass": true
+        },
+        {
+          "name": "Re Z with the 2.1 kOhm test load >= 100 ohm",
+          "actual": 111.78518939165262,
+          "limit": 100,
+          "pass": true
+        },
+        {
+          "name": "input target",
+          "actual": 0.0,
+          "limit": 1e-06,
+          "pass": true
+        },
+        {
+          "name": "STORE target",
+          "actual": 2.220446049250313e-16,
+          "limit": 1e-06,
+          "pass": true
+        },
+        {
+          "name": "settled FULL logic",
+          "actual": 1.3999187379364566,
+          "limit": ">=0.8*STORE if FULL; otherwise abs<=min(0.3,0.1*STORE), empty<=0.3",
+          "pass": true
+        },
+        {
+          "name": "FULL stops charging",
+          "actual": -1.015807801447423e-05,
+          "limit": 1e-09,
+          "pass": true
+        },
+        {
+          "name": "regulated reference",
+          "actual": 0.4950767291254393,
+          "limit": [
+            0.48,
+            0.52
+          ],
+          "pass": true
+        },
+        {
+          "name": "front-end static power from STORE",
+          "actual": 3.345480217861821e-05,
+          "limit": 4e-05,
+          "pass": true
+        }
+      ],
+      "iso_11898_2": {
+        "R_DC_ohm": null,
+        "R_1kHz_ohm": 127.55817820312619,
+        "ReZ_min_ohm": 118.0443555618574,
+        "ReZ_max_ohm": 127.55817820312619,
+        "ReZ_min_Hz": 20000000.0,
+        "ReZ_loaded_min_ohm": 111.78518939165262,
+        "ReZ_loaded_min_Hz": 20000000.0,
+        "complex_error_percent": {
+          "1MHz": 6.298556298758511,
+          "5MHz": 6.298556298758511,
+          "10MHz": 6.298556298758511,
+          "20MHz": 6.515123047328568
+        }
+      },
+      "metrics": {
+        "input_W": -0.0,
+        "net_held_STORE_W": -8.93980156251391e-05,
+        "rectifier_to_STORE_W": -1.422130922026392e-05,
+        "frontend_at_STORE_W": 3.345480217861821e-05,
+        "FULL_V": 1.3999187379364566,
+        "REF_V": 0.4950767291254393,
+        "GATE_V": 2.5879925150522462e-05,
+        "OP1_V": 2.5879925150522462e-05,
+        "PD_A": 1.28547877454002e-10,
+        "DUMP_A": 1.015795704304131e-05,
+        "LOCAL_V": 1.3999999920298867,
+        "UVS_V": 0.18468481742876522
+      },
+      "warning_codes": [
+        "CMI-2362",
+        "CMI-2639",
+        "SPECTRE-16518"
+      ]
+    }
+  ],
+  "source_hashes_unchanged": true,
+  "new_native_calls": 1,
+  "cancelled": [],
+  "comparison": {},
+  "analysis_exception": null,
+  "full_system_qualified": false
+}

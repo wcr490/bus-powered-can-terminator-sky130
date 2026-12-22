@@ -1,0 +1,294 @@
+{
+ "method": "What decides the grades of the 66 new line cases (can_term.py), and how much the passive features could give at best (2026-12-15).\nAdded after the results were known; the frozen scoring is in scores.json and is not changed.\n  ordering     the line drop at the die (DC, transistor-level terminal) of every weak case against its grade\n  boundary     load current against the level, and the loss at which W1 and W2 lie for that current\n  hindsight    best single threshold for each quantity, chosen on these same cases (an upper bound for a one-threshold rule)\n  left_out     leave-one-out with the passive features trained on the new cases themselves (3 nearest neighbours and a linear discriminant)\nusage: python3 -s fresh_lines_review.py   -> research/can_term/can_term/review.json",
+ "weak": 24,
+ "ordering_by_drop_mV": [
+  [
+   6.35,
+   "tcan332_r2_f05",
+   "low",
+   10.42,
+   "low"
+  ],
+  [
+   6.47,
+   "tcan332_r3_f06",
+   "low",
+   7.98,
+   "weak_incomplete"
+  ],
+  [
+   7.47,
+   "tcan332_r2_f04",
+   "low",
+   14.11,
+   "low"
+  ],
+  [
+   7.82,
+   "tcan332_r1_f05",
+   "low",
+   13.74,
+   "low"
+  ],
+  [
+   7.9,
+   "tcan1044_r5_f08",
+   "low",
+   12.38,
+   "low"
+  ],
+  [
+   8.62,
+   "tcan332_r1_f08",
+   "low",
+   12.12,
+   "low"
+  ],
+  [
+   9.99,
+   "tcan1044_r4_f03",
+   "low",
+   13.54,
+   "low"
+  ],
+  [
+   11.21,
+   "tcan1044_r4_f05",
+   "low",
+   14.34,
+   "middle"
+  ],
+  [
+   11.44,
+   "tcan1044_r6_f07",
+   "high",
+   19.81,
+   "middle"
+  ],
+  [
+   11.61,
+   "tcan1044_r6_f02",
+   "low",
+   14.1,
+   "middle"
+  ],
+  [
+   12.74,
+   "tcan1044_r4_f06",
+   "high",
+   15.49,
+   "middle"
+  ],
+  [
+   13.73,
+   "tcan1044_r5_f04",
+   "high",
+   21.5,
+   "high"
+  ],
+  [
+   14.11,
+   "tcan1044_r4_f09",
+   "high",
+   17.15,
+   "high"
+  ],
+  [
+   14.44,
+   "tcan1044_r5_f01",
+   "low",
+   14.93,
+   "high"
+  ],
+  [
+   15.93,
+   "tcan332_r2_f08",
+   "high",
+   24.37,
+   "high"
+  ],
+  [
+   17.13,
+   "tcan332_r3_f05",
+   "high",
+   19.11,
+   "weak_incomplete"
+  ],
+  [
+   17.95,
+   "tcan1044_r4_f04",
+   "high",
+   26.53,
+   "high"
+  ],
+  [
+   18.15,
+   "tcan332_r1_f01",
+   "high",
+   19.81,
+   "high"
+  ],
+  [
+   19.71,
+   "tcan1044_r5_f03",
+   "high",
+   20.54,
+   "high"
+  ],
+  [
+   20.08,
+   "tcan1044_r6_f09",
+   "high",
+   32.32,
+   "high"
+  ],
+  [
+   22.44,
+   "tcan332_r2_f09",
+   "high",
+   29.72,
+   "high"
+  ],
+  [
+   22.82,
+   "tcan332_r2_f02",
+   "high",
+   28.24,
+   "high"
+  ],
+  [
+   23.1,
+   "tcan332_r3_f02",
+   "high",
+   27.69,
+   "high"
+  ],
+  [
+   42.34,
+   "tcan1044_r5_f09",
+   "high",
+   29.32,
+   "high"
+  ]
+ ],
+ "load_current_uA": {
+  "offset": 8.941238232230383,
+  "per_volt": 393.63324738933693
+ },
+ "boundary_percent": {
+  "1 V": [
+   18.956888559139642,
+   22.219024158792102
+  ],
+  "1.1 V": [
+   17.56498419652158,
+   20.64862500995605
+  ],
+  "1.2 V": [
+   16.363498770508222,
+   19.28555778798299
+  ],
+  "1.3 V": [
+   15.31585871423761,
+   18.091305596861787
+  ],
+  "1.4 V": [
+   14.394293086345531,
+   17.036335781646716
+  ],
+  "1.47 V": [
+   13.812517107166379,
+   16.368193561019577
+  ]
+ },
+ "by_class": {
+  "outcome": {
+   "high": {
+    "n": 14,
+    "right": 11,
+    "wrong": 0,
+    "none": 3
+   },
+   "low": {
+    "n": 10,
+    "right": 6,
+    "wrong": 1,
+    "none": 3
+   }
+  },
+  "amplitude": {
+   "high": {
+    "n": 14,
+    "right": 12,
+    "wrong": 2,
+    "none": 0
+   },
+   "low": {
+    "n": 10,
+    "right": 2,
+    "wrong": 8,
+    "none": 0
+   }
+  },
+  "amplitude_edges": {
+   "high": {
+    "n": 14,
+    "right": 0,
+    "wrong": 14,
+    "none": 0
+   },
+   "low": {
+    "n": 10,
+    "right": 10,
+    "wrong": 0,
+    "none": 0
+   }
+  },
+  "relative_edges": {
+   "high": {
+    "n": 14,
+    "right": 14,
+    "wrong": 0,
+    "none": 0
+   },
+   "low": {
+    "n": 10,
+    "right": 0,
+    "wrong": 10,
+    "none": 0
+   }
+  },
+  "relative_edges_more_training": {
+   "high": {
+    "n": 14,
+    "right": 11,
+    "wrong": 3,
+    "none": 0
+   },
+   "low": {
+    "n": 10,
+    "right": 2,
+    "wrong": 8,
+    "none": 0
+   }
+  }
+ },
+ "hindsight_single_threshold": {
+  "drop": 22,
+  "drop_over_level": 23,
+  "amplitude_V": 16,
+  "rise_ns": 17,
+  "fall_ns": 15,
+  "amplitude_V_relative": 16,
+  "rise_ns_relative": 16,
+  "fall_ns_relative": 16
+ },
+ "left_out": {
+  "passive features, neighbours": 8,
+  "passive features, linear": 10,
+  "passive features relative to healthy, neighbours": 7,
+  "passive features relative to healthy, linear": 11,
+  "drop and level, neighbours": 21,
+  "drop and level, linear": 21
+ }
+}

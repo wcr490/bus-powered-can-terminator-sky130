@@ -1,0 +1,1448 @@
+{
+ "method": "Termination window as a conductance budget (2026-12-15, calculation on existing sweeps, no new simulation).\n\nA 100-130 ohm end termination may present between 1/130 and 1/100 S. This script reads the 105 held states of final and gives\n  1. the port conductance used by the board resistor, by the harvesting branch and by the diagnostic load, at low frequency;\n  2. the real part of the port impedance from 1 kHz to 20 MHz with the diagnostic load connected across the port.\nThe load was not part of the held states. It is added here as a resistor in parallel with the simulated port impedance: 2.1 kohm\n(nominal, switches neglected) and 1.8 kohm (the largest load current over corners and temperatures divided by its line voltage, rounded\nup). A real load sits behind the 0.54 ohm / 82 nH lead, which is ignored.\n  3. the same budget for the passive designs of fom_iso.py (127 ohm in parallel with R2, BAT15 and the store), and the power that is left to a\npassive design if it must stay above 100 ohm with the load connected. Load conductance for this part: 0.40 mS, the probe current of\njoint_window.json (TT 27 C, 0.39-0.40 mS) divided by the loaded line voltage. \"Window used\" is the conductance above 1/130 S at the lowest\nlow-frequency resistance of any state; power is that into the store at 2 V and 1.18 V stored.\nusage: python3 -s tools/can_term/port_budget.py  -> research/can_term/port_budget.json",
+ "summary": {
+  "states": 105,
+  "dominant_states": 60,
+  "window_mS": 2.3076923076923075,
+  "low_frequency_dominant_ohm": [
+   112.88834999122008,
+   113.28787465379664
+  ],
+  "low_frequency_recessive_ohm": [
+   127.3108499924727,
+   128.54560820774617
+  ],
+  "min_ReZ_ohm": 106.74215649750086,
+  "with_2100_ohm": {
+   "low_frequency_min_ohm": 107.12946045695003,
+   "min_ReZ_ohm": 101.58136162009758,
+   "worst_state": "f05c_ssm40_harvesting",
+   "states_below_100": 0
+  },
+  "with_1800_ohm": {
+   "low_frequency_min_ohm": 106.22628863285273,
+   "min_ReZ_ohm": 100.76933593552799,
+   "worst_state": "f05c_ssm40_harvesting",
+   "states_below_100": 0
+  },
+  "tt27_harvesting_mS": {
+   "floor_130_ohm": 7.6923076923076925,
+   "whole_port": 8.848160000123533,
+   "harvesting_and_front_end": 1.1558523078158407,
+   "load_2100_ohm": 0.47619047619047616,
+   "limit_100_ohm": 10.0
+  },
+  "designs": {
+   "this work": {
+    "lowest_ohm": 112.88834999122008,
+    "window_used_mS": 1.1660023111406277,
+    "of_which_board_resistor_mS": 0.0,
+    "store_mW": 2.19,
+    "mW_per_mS": 1.8782124006749685,
+    "with_load_ohm": 108.01107325500477
+   },
+   "passive, 100-ohm design": {
+    "R2_ohm": 436.3,
+    "lowest_ohm": 100.00163386605402,
+    "window_used_mS": 2.3075289237563803,
+    "of_which_board_resistor_mS": 0.11531254504396227,
+    "store_mW": 1.5202556011392268,
+    "mW_per_mS": 0.6588240717106302,
+    "with_load_ohm": 96.15535675390836
+   },
+   "passive, 113-ohm design": {
+    "R2_ohm": 924.3,
+    "lowest_ohm": 113.00071333567281,
+    "window_used_mS": 1.157193965522226,
+    "of_which_board_resistor_mS": 0.11531254504396227,
+    "store_mW": 0.7449265323354464,
+    "mW_per_mS": 0.6437352375919719,
+    "with_load_ohm": 108.11393272776775
+   },
+   "passive, 100 ohm with the load connected": {
+    "R2_ohm": 534.9,
+    "lowest_ohm": 104.1669891897352,
+    "window_used_mS": 1.9076625840583423,
+    "of_which_board_resistor_mS": 0.11531254504396227,
+    "store_mW": 1.2532801453377589,
+    "mW_per_mS": 0.6569716027409539,
+    "with_load_ohm": 100.00029723722315
+   }
+  },
+  "load_mS_joint_window": [
+   0.39967245037309296,
+   0.39898294937210543,
+   0.39441514903378433,
+   0.3936484566987832,
+   0.39967288181304045,
+   0.39898352811663
+  ]
+ },
+ "rows": {
+  "f05_ff27_empty_dominant": {
+   "low_frequency_ohm": 113.1744062705909,
+   "min_ReZ_ohm": 112.67939066905349,
+   "max_ReZ_ohm": 114.31648049770033,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.3870421131472,
+    "min_ReZ_ohm": 106.94724598827995
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.47954029754126,
+    "min_ReZ_ohm": 106.04804761686862
+   }
+  },
+  "f05_ff27_full_dominant": {
+   "low_frequency_ohm": 113.23271470705674,
+   "min_ReZ_ohm": 112.77563972772182,
+   "max_ReZ_ohm": 114.78707369783642,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.43953824121849,
+    "min_ReZ_ohm": 107.04177365835739
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.53115269749789,
+    "min_ReZ_ohm": 106.14220503287778
+   }
+  },
+  "f05_ff27_harvesting": {
+   "low_frequency_ohm": 113.07791294335104,
+   "min_ReZ_ohm": 109.95834643837082,
+   "max_ReZ_ohm": 113.49716665333894,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.30016136903112,
+    "min_ReZ_ohm": 104.49179360583445
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.39412118082488,
+    "min_ReZ_ohm": 103.63306606844944
+   }
+  },
+  "f05_ff27_low_reserve_dominant": {
+   "low_frequency_ohm": 113.13816998350205,
+   "min_ReZ_ohm": 111.79119271103062,
+   "max_ReZ_ohm": 113.95594883554712,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.35441654227924,
+    "min_ReZ_ohm": 106.14547876280218
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.44746373583708,
+    "min_ReZ_ohm": 105.2594584082844
+   }
+  },
+  "f05_ff27_quiet_full": {
+   "low_frequency_ohm": 127.81578055706841,
+   "min_ReZ_ohm": 117.18108661832981,
+   "max_ReZ_ohm": 127.81578055706841,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 120.48264566522846,
+    "min_ReZ_ohm": 111.02542084532595
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 119.34148866665896,
+    "min_ReZ_ohm": 110.06142920999545
+   }
+  },
+  "f05_ff27_quiet_normal": {
+   "low_frequency_ohm": 127.81398353253886,
+   "min_ReZ_ohm": 117.79421464461426,
+   "max_ReZ_ohm": 127.81398353253886,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 120.48104892421175,
+    "min_ReZ_ohm": 111.56726265778893
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 119.33992202936643,
+    "min_ReZ_ohm": 110.59258653876748
+   }
+  },
+  "f05_ff27_unpowered_recessive": {
+   "low_frequency_ohm": 127.81578056623353,
+   "min_ReZ_ohm": 118.36554751950446,
+   "max_ReZ_ohm": 127.81578056623353,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 120.48264567290488,
+    "min_ReZ_ohm": 112.076331354448
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 119.3414886741193,
+    "min_ReZ_ohm": 111.09226760019912
+   }
+  },
+  "f05_fs27_empty_dominant": {
+   "low_frequency_ohm": 113.08571330035693,
+   "min_ReZ_ohm": 112.02747453596274,
+   "max_ReZ_ohm": 114.15588949143758,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.3071849432492,
+    "min_ReZ_ohm": 106.36560168504138
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.4010266383141,
+    "min_ReZ_ohm": 105.47701912039297
+   }
+  },
+  "f05_fs27_full_dominant": {
+   "low_frequency_ohm": 113.14751489886523,
+   "min_ReZ_ohm": 112.10698484083113,
+   "max_ReZ_ohm": 114.68929858066292,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.36283039984377,
+    "min_ReZ_ohm": 106.44071052397796
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.45573602459868,
+    "min_ReZ_ohm": 105.55140757054444
+   }
+  },
+  "f05_fs27_harvesting": {
+   "low_frequency_ohm": 112.98196694650585,
+   "min_ReZ_ohm": 109.3521361671863,
+   "max_ReZ_ohm": 113.33812669073865,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.2137659193025,
+    "min_ReZ_ohm": 103.9488193221266
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.30917803605855,
+    "min_ReZ_ohm": 103.09967161328066
+   }
+  },
+  "f05_fs27_low_reserve_dominant": {
+   "low_frequency_ohm": 113.04659440967934,
+   "min_ReZ_ohm": 111.21444759965492,
+   "max_ReZ_ohm": 113.8050286107252,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.27196113291721,
+    "min_ReZ_ohm": 105.63118939776913
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.36639511685684,
+    "min_ReZ_ohm": 104.75459693034543
+   }
+  },
+  "f05_fs27_quiet_full": {
+   "low_frequency_ohm": 128.1147897260645,
+   "min_ReZ_ohm": 117.40459394141713,
+   "max_ReZ_ohm": 128.1147897260645,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 120.74829348716766,
+    "min_ReZ_ohm": 111.22675064781743
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 119.60212268558098,
+    "min_ReZ_ohm": 110.25938302612073
+   }
+  },
+  "f05_fs27_quiet_normal": {
+   "low_frequency_ohm": 128.11232776355777,
+   "min_ReZ_ohm": 117.98473829434259,
+   "max_ReZ_ohm": 128.11232776355777,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 120.74610650429042,
+    "min_ReZ_ohm": 111.73935443924817
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 119.59997702397872,
+    "min_ReZ_ohm": 110.76186518620813
+   }
+  },
+  "f05_fs27_unpowered_recessive": {
+   "low_frequency_ohm": 128.1147897353569,
+   "min_ReZ_ohm": 118.56576473090634,
+   "max_ReZ_ohm": 128.1147897353569,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 120.74829349494757,
+    "min_ReZ_ohm": 112.2567698841494
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 119.60212269314144,
+    "min_ReZ_ohm": 111.26969417978438
+   }
+  },
+  "f05_sf27_empty_dominant": {
+   "low_frequency_ohm": 113.14533857324555,
+   "min_ReZ_ohm": 111.67779665347906,
+   "max_ReZ_ohm": 114.04330993537347,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.3608709122834,
+    "min_ReZ_ohm": 106.04429267060172
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.45380950753018,
+    "min_ReZ_ohm": 105.16011758105113
+   }
+  },
+  "f05_sf27_full_dominant": {
+   "low_frequency_ohm": 113.19938824180022,
+   "min_ReZ_ohm": 111.96551505142938,
+   "max_ReZ_ohm": 114.55436339089941,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.40953416743598,
+    "min_ReZ_ohm": 106.3109457699448
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.50165376927488,
+    "min_ReZ_ohm": 105.4234576020351
+   }
+  },
+  "f05_sf27_harvesting": {
+   "low_frequency_ohm": 113.02551211593585,
+   "min_ReZ_ohm": 109.06559610855116,
+   "max_ReZ_ohm": 113.37083929222402,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.2529774936013,
+    "min_ReZ_ohm": 103.68501368893052
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.34773060811179,
+    "min_ReZ_ohm": 102.8393894590505
+   }
+  },
+  "f05_sf27_low_reserve_dominant": {
+   "low_frequency_ohm": 113.09747984675793,
+   "min_ReZ_ohm": 110.87241075472787,
+   "max_ReZ_ohm": 113.77140562067686,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.3177796464939,
+    "min_ReZ_ohm": 105.31673647159366
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.41144315379114,
+    "min_ReZ_ohm": 104.44443115984944
+   }
+  },
+  "f05_sf27_quiet_full": {
+   "low_frequency_ohm": 127.76074898695039,
+   "min_ReZ_ohm": 117.1888093687707,
+   "max_ReZ_ohm": 127.76074898695039,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 120.43374636256365,
+    "min_ReZ_ohm": 111.02787674051822
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 119.29351109692105,
+    "min_ReZ_ohm": 110.06315477644833
+   }
+  },
+  "f05_sf27_quiet_normal": {
+   "low_frequency_ohm": 127.75862706216549,
+   "min_ReZ_ohm": 117.66670959248441,
+   "max_ReZ_ohm": 127.75862706216549,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 120.43186083904439,
+    "min_ReZ_ohm": 111.45211902693889
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 119.29166110736149,
+    "min_ReZ_ohm": 110.47932905561146
+   }
+  },
+  "f05_sf27_unpowered_recessive": {
+   "low_frequency_ohm": 127.76074899622209,
+   "min_ReZ_ohm": 118.2015242620408,
+   "max_ReZ_ohm": 127.76074899622209,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 120.4337463703299,
+    "min_ReZ_ohm": 111.92981144808354
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 119.2935111044688,
+    "min_ReZ_ohm": 110.9483920590418
+   }
+  },
+  "f05_ss27_empty_dominant": {
+   "low_frequency_ohm": 113.04212174607005,
+   "min_ReZ_ohm": 111.20918763403327,
+   "max_ReZ_ohm": 113.9496582614542,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.2679337347634,
+    "min_ReZ_ohm": 105.62735952808899
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.36243542726827,
+    "min_ReZ_ohm": 104.75097162052751
+   }
+  },
+  "f05_ss27_full_dominant": {
+   "low_frequency_ohm": 113.09991016186527,
+   "min_ReZ_ohm": 111.4590501434151,
+   "max_ReZ_ohm": 114.52533329529561,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.31996791156793,
+    "min_ReZ_ohm": 105.85572565819942
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.41359461347628,
+    "min_ReZ_ohm": 104.97601984044347
+   }
+  },
+  "f05_ss27_harvesting": {
+   "low_frequency_ohm": 112.93513908582234,
+   "min_ReZ_ohm": 108.65124899581758,
+   "max_ReZ_ohm": 113.24774608398762,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.171596623803,
+    "min_ReZ_ohm": 103.31468795181185
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.2677171857156,
+    "min_ReZ_ohm": 102.47573538009046
+   }
+  },
+  "f05_ss27_low_reserve_dominant": {
+   "low_frequency_ohm": 113.00124527191747,
+   "min_ReZ_ohm": 110.46275195007942,
+   "max_ReZ_ohm": 113.66578677114774,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.23112586502516,
+    "min_ReZ_ohm": 104.95273768590958
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.32624625433535,
+    "min_ReZ_ohm": 104.08730766441677
+   }
+  },
+  "f05_ss27_quiet_full": {
+   "low_frequency_ohm": 128.07409741178094,
+   "min_ReZ_ohm": 117.10180992725668,
+   "max_ReZ_ohm": 128.07409741178094,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 120.71214552815839,
+    "min_ReZ_ohm": 110.95714486344471
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 119.56665761848798,
+    "min_ReZ_ohm": 109.99477811611484
+   }
+  },
+  "f05_ss27_quiet_normal": {
+   "low_frequency_ohm": 128.07163701376848,
+   "min_ReZ_ohm": 117.93175336754733,
+   "max_ReZ_ohm": 128.07163701376848,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 120.70995985516198,
+    "min_ReZ_ohm": 111.69109779373285
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 119.56451322982421,
+    "min_ReZ_ohm": 110.7143367376525
+   }
+  },
+  "f05_ss27_unpowered_recessive": {
+   "low_frequency_ohm": 128.0740974210943,
+   "min_ReZ_ohm": 118.48954134208952,
+   "max_ReZ_ohm": 128.0740974210943,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 120.71214553595625,
+    "min_ReZ_ohm": 112.18899712202487
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 119.56665762606598,
+    "min_ReZ_ohm": 111.20319336308006
+   }
+  },
+  "f05_tt27_empty_dominant": {
+   "low_frequency_ohm": 113.11794920371595,
+   "min_ReZ_ohm": 112.02455728686355,
+   "max_ReZ_ohm": 114.13432810749049,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.33621017108874,
+    "min_ReZ_ohm": 106.35962391853822
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.42956366216198,
+    "min_ReZ_ohm": 105.4705911385169
+   }
+  },
+  "f05_tt27_full_dominant": {
+   "low_frequency_ohm": 113.17581519753656,
+   "min_ReZ_ohm": 112.15632532671617,
+   "max_ReZ_ohm": 114.65261704946302,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.38831062876842,
+    "min_ReZ_ohm": 106.48407101606232
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.48078746393413,
+    "min_ReZ_ohm": 105.59387400945482
+   }
+  },
+  "f05_tt27_harvesting": {
+   "low_frequency_ohm": 113.01784777694328,
+   "min_ReZ_ohm": 109.37434931766633,
+   "max_ReZ_ohm": 113.38629594898376,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.24607601793888,
+    "min_ReZ_ohm": 103.96693156784318
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.34094513810092,
+    "min_ReZ_ohm": 103.1171755269363
+   }
+  },
+  "f05_tt27_low_reserve_dominant": {
+   "low_frequency_ohm": 113.08008670568897,
+   "min_ReZ_ohm": 111.20838590878719,
+   "max_ReZ_ohm": 113.81962758291317,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.30211866659243,
+    "min_ReZ_ohm": 105.62134191104902
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.39604556291964,
+    "min_ReZ_ohm": 104.74423633739998
+   }
+  },
+  "f05_tt27_quiet_full": {
+   "low_frequency_ohm": 127.95364894051731,
+   "min_ReZ_ohm": 117.18150709982702,
+   "max_ReZ_ohm": 127.95364894051731,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 120.60514052042357,
+    "min_ReZ_ohm": 111.02725666304272
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 119.46167292219458,
+    "min_ReZ_ohm": 110.06345735688522
+   }
+  },
+  "f05_tt27_quiet_normal": {
+   "low_frequency_ohm": 127.9515206020861,
+   "min_ReZ_ohm": 117.89646790829185,
+   "max_ReZ_ohm": 127.9515206020861,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 120.60324962533072,
+    "min_ReZ_ohm": 111.65923664387829
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 119.45981771229569,
+    "min_ReZ_ohm": 110.68299804133471
+   }
+  },
+  "f05_tt27_unpowered_recessive": {
+   "low_frequency_ohm": 127.95364894977597,
+   "min_ReZ_ohm": 118.46818071854499,
+   "max_ReZ_ohm": 127.95364894977597,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 120.6051405281769,
+    "min_ReZ_ohm": 112.1690641304319
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 119.46167292972946,
+    "min_ReZ_ohm": 111.18348885802511
+   }
+  },
+  "f05_ttm40_empty_dominant": {
+   "low_frequency_ohm": 113.13727397448001,
+   "min_ReZ_ohm": 111.72952999567919,
+   "max_ReZ_ohm": 113.95700233742056,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.35360980130108,
+    "min_ReZ_ohm": 106.09313641685137
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.44667056825871,
+    "min_ReZ_ohm": 105.20845693269689
+   }
+  },
+  "f05_ttm40_full_dominant": {
+   "low_frequency_ohm": 113.19720989426973,
+   "min_ReZ_ohm": 111.98624058203346,
+   "max_ReZ_ohm": 114.4809278913376,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.4075729525489,
+    "min_ReZ_ohm": 106.33043650000984
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.49972556830141,
+    "min_ReZ_ohm": 105.44274853159644
+   }
+  },
+  "f05_ttm40_harvesting": {
+   "low_frequency_ohm": 113.0031606737174,
+   "min_ReZ_ohm": 107.4463998634576,
+   "max_ReZ_ohm": 113.11413360309533,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.23285065036873,
+    "min_ReZ_ohm": 102.21905509088087
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.32794205291654,
+    "min_ReZ_ohm": 101.39685954815448
+   }
+  },
+  "f05_ttm40_low_reserve_dominant": {
+   "low_frequency_ohm": 113.09863105370508,
+   "min_ReZ_ohm": 110.78251293021876,
+   "max_ReZ_ohm": 113.6588843259971,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.31881619742614,
+    "min_ReZ_ohm": 105.23600415847405
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.4124622704833,
+    "min_ReZ_ohm": 104.36508700450753
+   }
+  },
+  "f05_ttm40_quiet_full": {
+   "low_frequency_ohm": 128.52925154944865,
+   "min_ReZ_ohm": 117.84681872080388,
+   "max_ReZ_ohm": 128.52925154944865,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 121.11639467501693,
+    "min_ReZ_ohm": 111.62137185382505
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 119.96325838587428,
+    "min_ReZ_ohm": 110.64681715782677
+   }
+  },
+  "f05_ttm40_quiet_normal": {
+   "low_frequency_ohm": 128.5252869287749,
+   "min_ReZ_ohm": 118.64564688185251,
+   "max_ReZ_ohm": 128.5252869287749,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 121.11287417512526,
+    "min_ReZ_ohm": 112.32710633672656
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 119.95980460249962,
+    "min_ReZ_ohm": 111.33860388314999
+   }
+  },
+  "f05_ttm40_unpowered_recessive": {
+   "low_frequency_ohm": 128.52925155862025,
+   "min_ReZ_ohm": 119.18115908754204,
+   "max_ReZ_ohm": 128.52925155862025,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 121.11639468269138,
+    "min_ReZ_ohm": 112.80532531741697
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 119.96325839333161,
+    "min_ReZ_ohm": 111.8081697311782
+   }
+  },
+  "f05c_ff85_empty_dominant": {
+   "low_frequency_ohm": 113.21771538030656,
+   "min_ReZ_ohm": 112.85987237456617,
+   "max_ReZ_ohm": 114.46614086821394,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.42603434295995,
+    "min_ReZ_ohm": 107.1098793259985
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.51787616667185,
+    "min_ReZ_ohm": 106.20797152978794
+   }
+  },
+  "f05c_ff85_full_dominant": {
+   "low_frequency_ohm": 113.27414377461952,
+   "min_ReZ_ohm": 112.86345793721308,
+   "max_ReZ_ohm": 114.88966245185156,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.47683589045944,
+    "min_ReZ_ohm": 107.1210905329263
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.56782221305181,
+    "min_ReZ_ohm": 106.22022533722591
+   }
+  },
+  "f05c_ff85_harvesting": {
+   "low_frequency_ohm": 113.13471402792962,
+   "min_ReZ_ohm": 110.73460250939989,
+   "max_ReZ_ohm": 113.75996526522141,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.35130489476477,
+    "min_ReZ_ohm": 105.19552730697497
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.44440444116364,
+    "min_ReZ_ohm": 104.3256739239314
+   }
+  },
+  "f05c_ff85_low_reserve_dominant": {
+   "low_frequency_ohm": 113.18286048184149,
+   "min_ReZ_ohm": 111.96066815380597,
+   "max_ReZ_ohm": 114.14023719455727,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.39465376180627,
+    "min_ReZ_ohm": 106.299110551063
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.48702383687973,
+    "min_ReZ_ohm": 105.41064647386607
+   }
+  },
+  "f05c_ff85_quiet_full": {
+   "low_frequency_ohm": 127.33484243747967,
+   "min_ReZ_ohm": 116.34349632713855,
+   "max_ReZ_ohm": 127.33484243747967,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 120.05521762912203,
+    "min_ReZ_ohm": 110.26884771370321
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 118.9221050029542,
+    "min_ReZ_ohm": 109.31722099197894
+   }
+  },
+  "f05c_ff85_quiet_normal": {
+   "low_frequency_ohm": 127.33322105113834,
+   "min_ReZ_ohm": 116.4710960390799,
+   "max_ReZ_ohm": 127.33322105113834,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 120.05377632862653,
+    "min_ReZ_ohm": 110.3808986260685
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 118.92069078057862,
+    "min_ReZ_ohm": 109.42695055259834
+   }
+  },
+  "f05c_ff85_unpowered_recessive": {
+   "low_frequency_ohm": 127.33484244581133,
+   "min_ReZ_ohm": 116.49470933233818,
+   "max_ReZ_ohm": 127.33484244581133,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 120.05521763610487,
+    "min_ReZ_ohm": 110.40017771333824
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 118.92210500974117,
+    "min_ReZ_ohm": 109.445601183938
+   }
+  },
+  "f05c_ffm40_empty_dominant": {
+   "low_frequency_ohm": 113.19656923000592,
+   "min_ReZ_ohm": 112.44388178148998,
+   "max_ReZ_ohm": 114.15897348813179,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.40699614701128,
+    "min_ReZ_ohm": 106.73496601085232
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.4991584721759,
+    "min_ReZ_ohm": 105.83931007077896
+   }
+  },
+  "f05c_ffm40_full_dominant": {
+   "low_frequency_ohm": 113.25656800936426,
+   "min_ReZ_ohm": 112.65144907474874,
+   "max_ReZ_ohm": 114.6576167578701,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.46101299762091,
+    "min_ReZ_ohm": 106.92972665523564
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.55226582140186,
+    "min_ReZ_ohm": 106.03200826170239
+   }
+  },
+  "f05c_ffm40_harvesting": {
+   "low_frequency_ohm": 113.06973008835371,
+   "min_ReZ_ohm": 108.05208470589042,
+   "max_ReZ_ohm": 113.22033226636417,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.29279333530484,
+    "min_ReZ_ohm": 102.76716511430641
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.38687704867844,
+    "min_ReZ_ohm": 101.93617597641352
+   }
+  },
+  "f05c_ffm40_low_reserve_dominant": {
+   "low_frequency_ohm": 113.16031874818701,
+   "min_ReZ_ohm": 111.42948456112639,
+   "max_ReZ_ohm": 113.80174691293665,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.37435844945415,
+    "min_ReZ_ohm": 105.81895837526848
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.46707008861321,
+    "min_ReZ_ohm": 104.93830269136
+   }
+  },
+  "f05c_ffm40_quiet_full": {
+   "low_frequency_ohm": 128.49820187079482,
+   "min_ReZ_ohm": 118.00080159512052,
+   "max_ReZ_ohm": 128.49820187079482,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 121.08882287882557,
+    "min_ReZ_ohm": 111.75806323413207
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 119.9362090481394,
+    "min_ReZ_ohm": 110.78090861070024
+   }
+  },
+  "f05c_ffm40_quiet_normal": {
+   "low_frequency_ohm": 128.49506470427437,
+   "min_ReZ_ohm": 118.65831764434934,
+   "max_ReZ_ohm": 128.49506470427437,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 121.08603706448424,
+    "min_ReZ_ohm": 112.338377534392
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 119.93347601573511,
+    "min_ReZ_ohm": 111.34966435719812
+   }
+  },
+  "f05c_ffm40_unpowered_recessive": {
+   "low_frequency_ohm": 128.4982018800199,
+   "min_ReZ_ohm": 119.2392651278697,
+   "max_ReZ_ohm": 128.4982018800199,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 121.08882288654512,
+    "min_ReZ_ohm": 112.85658449274169
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 119.93620905564059,
+    "min_ReZ_ohm": 111.8584043866217
+   }
+  },
+  "f05c_fs85_empty_dominant": {
+   "low_frequency_ohm": 113.09952642462443,
+   "min_ReZ_ohm": 112.25148790049394,
+   "max_ReZ_ohm": 114.36092042312613,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.31962239323047,
+    "min_ReZ_ohm": 106.56806466532758
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.41325490658635,
+    "min_ReZ_ohm": 105.67619353758401
+   }
+  },
+  "f05c_fs85_full_dominant": {
+   "low_frequency_ohm": 113.15955037875747,
+   "min_ReZ_ohm": 112.23748658395448,
+   "max_ReZ_ohm": 114.86612896449704,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.37366664817952,
+    "min_ReZ_ohm": 106.55873923371476
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.46638992944779,
+    "min_ReZ_ohm": 105.66753157740709
+   }
+  },
+  "f05c_fs85_harvesting": {
+   "low_frequency_ohm": 113.007119447636,
+   "min_ReZ_ohm": 110.10298770708772,
+   "max_ReZ_ohm": 113.60506164034987,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.23641544332658,
+    "min_ReZ_ohm": 104.62878897695762
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.33144693395988,
+    "min_ReZ_ohm": 103.76880636991032
+   }
+  },
+  "f05c_fs85_low_reserve_dominant": {
+   "low_frequency_ohm": 113.06027015577277,
+   "min_ReZ_ohm": 111.36834296038052,
+   "max_ReZ_ohm": 114.02447976799492,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.28427532239748,
+    "min_ReZ_ohm": 105.7707515429325
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.37850226492142,
+    "min_ReZ_ohm": 104.89196497805311
+   }
+  },
+  "f05c_fs85_quiet_full": {
+   "low_frequency_ohm": 127.54792822250357,
+   "min_ReZ_ohm": 116.76542949255729,
+   "max_ReZ_ohm": 127.54792822250357,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 120.24461785913611,
+    "min_ReZ_ohm": 110.65413513460435
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 119.10794411978146,
+    "min_ReZ_ohm": 109.69684841160198
+   }
+  },
+  "f05c_fs85_quiet_normal": {
+   "low_frequency_ohm": 127.54532532770435,
+   "min_ReZ_ohm": 117.12130891383013,
+   "max_ReZ_ohm": 127.54532532770435,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 120.24230450737865,
+    "min_ReZ_ohm": 110.96651596952485
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 119.10567429711064,
+    "min_ReZ_ohm": 110.00273737835424
+   }
+  },
+  "f05c_fs85_unpowered_recessive": {
+   "low_frequency_ohm": 127.54792823138374,
+   "min_ReZ_ohm": 117.20429745766494,
+   "max_ReZ_ohm": 127.54792823138374,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 120.2446178665765,
+    "min_ReZ_ohm": 111.03864234397413
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 119.10794412701284,
+    "min_ReZ_ohm": 110.07325207740854
+   }
+  },
+  "f05c_fsm40_empty_dominant": {
+   "low_frequency_ohm": 113.0616762691925,
+   "min_ReZ_ohm": 111.72235431567047,
+   "max_ReZ_ohm": 113.86181764224462,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.28554143423591,
+    "min_ReZ_ohm": 106.08967540190697
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.37974708793112,
+    "min_ReZ_ohm": 105.20555007124696
+   }
+  },
+  "f05c_fsm40_full_dominant": {
+   "low_frequency_ohm": 113.12588306624947,
+   "min_ReZ_ohm": 111.91744919112826,
+   "max_ReZ_ohm": 114.39981333589495,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.34335369675946,
+    "min_ReZ_ohm": 106.26915422854582
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.43658701389722,
+    "min_ReZ_ohm": 105.38259882660834
+   }
+  },
+  "f05c_fsm40_harvesting": {
+   "low_frequency_ohm": 112.92468146575301,
+   "min_ReZ_ohm": 107.53646289803497,
+   "max_ReZ_ohm": 113.00914109535715,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.1621791140571,
+    "min_ReZ_ohm": 102.30031430911215
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.25845785293784,
+    "min_ReZ_ohm": 101.47677753541568
+   }
+  },
+  "f05c_fsm40_low_reserve_dominant": {
+   "low_frequency_ohm": 113.02180755743466,
+   "min_ReZ_ohm": 110.82272773001363,
+   "max_ReZ_ohm": 113.54909356679785,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.24964167100143,
+    "min_ReZ_ohm": 105.27595874307698
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.34445085765593,
+    "min_ReZ_ohm": 104.40492754482415
+   }
+  },
+  "f05c_fsm40_quiet_full": {
+   "low_frequency_ohm": 128.5456081985437,
+   "min_ReZ_ohm": 117.9254116210811,
+   "max_ReZ_ohm": 128.5456081985437,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 121.1309189032855,
+    "min_ReZ_ohm": 111.69173645522618
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 119.97750734722273,
+    "min_ReZ_ohm": 110.71593608076483
+   }
+  },
+  "f05c_fsm40_quiet_normal": {
+   "low_frequency_ohm": 128.54131211547625,
+   "min_ReZ_ohm": 118.52339534560842,
+   "max_ReZ_ohm": 128.54131211547625,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 121.12710412693313,
+    "min_ReZ_ohm": 112.21919710419041
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 119.97376487260225,
+    "min_ReZ_ohm": 111.2328419212791
+   }
+  },
+  "f05c_fsm40_unpowered_recessive": {
+   "low_frequency_ohm": 128.54560820774617,
+   "min_ReZ_ohm": 119.12934871236644,
+   "max_ReZ_ohm": 128.54560820774617,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 121.13091891098561,
+    "min_ReZ_ohm": 112.75959327244878
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 119.97750735470495,
+    "min_ReZ_ohm": 111.76334759231744
+   }
+  },
+  "f05c_sf85_empty_dominant": {
+   "low_frequency_ohm": 113.23681780750186,
+   "min_ReZ_ohm": 111.90016178799094,
+   "max_ReZ_ohm": 114.21754914894996,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.44323223056159,
+    "min_ReZ_ohm": 106.24507855681574
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.53478448539772,
+    "min_ReZ_ohm": 105.35759086263732
+   }
+  },
+  "f05c_sf85_full_dominant": {
+   "low_frequency_ohm": 113.28787465379664,
+   "min_ReZ_ohm": 112.07556029027599,
+   "max_ReZ_ohm": 114.68191533077696,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.48919718065045,
+    "min_ReZ_ohm": 106.41046372528591
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.57997527784971,
+    "min_ReZ_ohm": 105.5213681986185
+   }
+  },
+  "f05c_sf85_harvesting": {
+   "low_frequency_ohm": 113.14060208902492,
+   "min_ReZ_ohm": 109.87154889604057,
+   "max_ReZ_ohm": 113.66091318287944,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.35660633702263,
+    "min_ReZ_ohm": 104.4157022613019
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.44961668675542,
+    "min_ReZ_ohm": 103.55857647676442
+   }
+  },
+  "f05c_sf85_low_reserve_dominant": {
+   "low_frequency_ohm": 113.19451911700043,
+   "min_ReZ_ohm": 111.15163104299916,
+   "max_ReZ_ohm": 113.95910620572779,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.40515038008786,
+    "min_ReZ_ohm": 105.56910449665601
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.49734377509984,
+    "min_ReZ_ohm": 104.69270208993028
+   }
+  },
+  "f05c_sf85_quiet_full": {
+   "low_frequency_ohm": 127.31311915531604,
+   "min_ReZ_ohm": 115.61430111399905,
+   "max_ReZ_ohm": 127.31311915531604,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 120.03590696392742,
+    "min_ReZ_ohm": 109.6200515416599
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 118.90315710711727,
+    "min_ReZ_ohm": 108.68053713891297
+   }
+  },
+  "f05c_sf85_quiet_normal": {
+   "low_frequency_ohm": 127.3108499924727,
+   "min_ReZ_ohm": 116.17706297492082,
+   "max_ReZ_ohm": 127.3108499924727,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 120.03388979532332,
+    "min_ReZ_ohm": 110.1157794747316
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 118.90117782959264,
+    "min_ReZ_ohm": 109.16623610522298
+   }
+  },
+  "f05c_sf85_unpowered_recessive": {
+   "low_frequency_ohm": 127.31311916352647,
+   "min_ReZ_ohm": 115.99843895952957,
+   "max_ReZ_ohm": 127.31311916352647,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 120.03590697080885,
+    "min_ReZ_ohm": 109.95473150744144
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 118.90315711380573,
+    "min_ReZ_ohm": 109.00786539862086
+   }
+  },
+  "f05c_sfm40_empty_dominant": {
+   "low_frequency_ohm": 113.1592943353244,
+   "min_ReZ_ohm": 111.35835152634003,
+   "max_ReZ_ohm": 113.8929454187868,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.37343611585248,
+    "min_ReZ_ohm": 105.75600680127812
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.46616327611213,
+    "min_ReZ_ohm": 104.87657959376303
+   }
+  },
+  "f05c_sfm40_full_dominant": {
+   "low_frequency_ohm": 113.21643357487729,
+   "min_ReZ_ohm": 111.79311095864585,
+   "max_ReZ_ohm": 114.40781919362917,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.4248803244847,
+    "min_ReZ_ohm": 106.15521786740848
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.51674157726504,
+    "min_ReZ_ohm": 105.27027311392291
+   }
+  },
+  "f05c_sfm40_harvesting": {
+   "low_frequency_ohm": 112.987073122216,
+   "min_ReZ_ohm": 107.04214792759394,
+   "max_ReZ_ohm": 113.0950730881299,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.21836401177704,
+    "min_ReZ_ohm": 101.85317929152572
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.31369886401266,
+    "min_ReZ_ohm": 101.03684577630833
+   }
+  },
+  "f05c_sfm40_low_reserve_dominant": {
+   "low_frequency_ohm": 113.10425950631955,
+   "min_ReZ_ohm": 110.40120973386074,
+   "max_ReZ_ohm": 113.6240026509975,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.32388406150568,
+    "min_ReZ_ohm": 104.8910842365211
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.41744489342194,
+    "min_ReZ_ohm": 104.02572517562801
+   }
+  },
+  "f05c_sfm40_quiet_full": {
+   "low_frequency_ohm": 128.47508949960894,
+   "min_ReZ_ohm": 117.71797809285779,
+   "max_ReZ_ohm": 128.47508949960894,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 121.06829883214331,
+    "min_ReZ_ohm": 111.5062255428277
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 119.91607383596268,
+    "min_ReZ_ohm": 110.53374091851879
+   }
+  },
+  "f05c_sfm40_quiet_normal": {
+   "low_frequency_ohm": 128.47195346272622,
+   "min_ReZ_ohm": 118.77575924813233,
+   "max_ReZ_ohm": 128.47195346272622,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 121.06551396309796,
+    "min_ReZ_ohm": 112.44251236578116
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 119.91334172211884,
+    "min_ReZ_ohm": 111.45180057545086
+   }
+  },
+  "f05c_sfm40_unpowered_recessive": {
+   "low_frequency_ohm": 128.47508950892504,
+   "min_ReZ_ohm": 119.1904017043833,
+   "max_ReZ_ohm": 128.47508950892504,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 121.06829883993923,
+    "min_ReZ_ohm": 112.81324159887687
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 119.91607384353813,
+    "min_ReZ_ohm": 111.81589081007117
+   }
+  },
+  "f05c_ss85_empty_dominant": {
+   "low_frequency_ohm": 113.05413482427818,
+   "min_ReZ_ohm": 111.47164815086502,
+   "max_ReZ_ohm": 114.12202436990452,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.27875084340498,
+    "min_ReZ_ohm": 105.86459020426787
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.37307067327673,
+    "min_ReZ_ohm": 104.98435211598517
+   }
+  },
+  "f05c_ss85_full_dominant": {
+   "low_frequency_ohm": 113.10963258921196,
+   "min_ReZ_ohm": 111.61832906014901,
+   "max_ReZ_ohm": 114.68445428774282,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.32872196886105,
+    "min_ReZ_ohm": 105.99977056180335
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.42220142416572,
+    "min_ReZ_ohm": 105.11773868952055
+   }
+  },
+  "f05c_ss85_harvesting": {
+   "low_frequency_ohm": 112.96282280538632,
+   "min_ReZ_ohm": 109.41368235456554,
+   "max_ReZ_ohm": 113.48896409328275,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.19652650584688,
+    "min_ReZ_ohm": 104.0056068626806
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.29222827838579,
+    "min_ReZ_ohm": 103.15571641416338
+   }
+  },
+  "f05c_ss85_low_reserve_dominant": {
+   "low_frequency_ohm": 113.01491005036252,
+   "min_ReZ_ohm": 110.75756102056017,
+   "max_ReZ_ohm": 113.83672127793466,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.24343068300624,
+    "min_ReZ_ohm": 105.21944652537194
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.33834426620834,
+    "min_ReZ_ohm": 104.34972495384442
+   }
+  },
+  "f05c_ss85_quiet_full": {
+   "low_frequency_ohm": 127.50304302861389,
+   "min_ReZ_ohm": 116.39755261401724,
+   "max_ReZ_ohm": 127.50304302861389,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 120.20472489296178,
+    "min_ReZ_ohm": 110.32597660747705
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 119.06880168341175,
+    "min_ReZ_ohm": 109.37468544851038
+   }
+  },
+  "f05c_ss85_quiet_normal": {
+   "low_frequency_ohm": 127.49962914951257,
+   "min_ReZ_ohm": 116.98993272758473,
+   "max_ReZ_ohm": 127.49962914951257,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 120.201690646762,
+    "min_ReZ_ohm": 110.8480767885341
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 119.06582451217847,
+    "min_ReZ_ohm": 109.88626888748288
+   }
+  },
+  "f05c_ss85_unpowered_recessive": {
+   "low_frequency_ohm": 127.50304303753443,
+   "min_ReZ_ohm": 116.86342753015867,
+   "max_ReZ_ohm": 127.50304303753443,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 120.20472490043647,
+    "min_ReZ_ohm": 110.73339725741394
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 119.06880169067652,
+    "min_ReZ_ohm": 109.77340076217351
+   }
+  },
+  "f05c_ssm40_empty_dominant": {
+   "low_frequency_ohm": 113.03611616697225,
+   "min_ReZ_ohm": 110.85106489056699,
+   "max_ReZ_ohm": 113.72661809492774,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.26252600072202,
+    "min_ReZ_ohm": 105.30353380293046
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.35711860394488,
+    "min_ReZ_ohm": 104.43238155537829
+   }
+  },
+  "f05c_ssm40_full_dominant": {
+   "low_frequency_ohm": 113.09684028127266,
+   "min_ReZ_ohm": 111.23779145196166,
+   "max_ReZ_ohm": 114.28698693046016,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.31720377967856,
+    "min_ReZ_ohm": 105.65551785507877
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.41087697279502,
+    "min_ReZ_ohm": 104.77902786089089
+   }
+  },
+  "f05c_ssm40_harvesting": {
+   "low_frequency_ohm": 112.88834999122008,
+   "min_ReZ_ohm": 106.74215649750086,
+   "max_ReZ_ohm": 112.95419463661642,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.12946045695003,
+    "min_ReZ_ohm": 101.58136162009758
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.22628863285273,
+    "min_ReZ_ohm": 100.76933593552799
+   }
+  },
+  "f05c_ssm40_low_reserve_dominant": {
+   "low_frequency_ohm": 112.99256282946136,
+   "min_ReZ_ohm": 109.99580931402247,
+   "max_ReZ_ohm": 113.46495839998262,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.22330744685833,
+    "min_ReZ_ohm": 104.52928642606916
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.31855922754426,
+    "min_ReZ_ohm": 103.67051320839025
+   }
+  },
+  "f05c_ssm40_quiet_full": {
+   "low_frequency_ohm": 128.54263394904405,
+   "min_ReZ_ohm": 117.66766607356813,
+   "max_ReZ_ohm": 128.54263394904405,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 121.12827787235436,
+    "min_ReZ_ohm": 111.46220346663806
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 119.97491637223982,
+    "min_ReZ_ohm": 110.49065559235014
+   }
+  },
+  "f05c_ssm40_quiet_normal": {
+   "low_frequency_ohm": 128.5383380669334,
+   "min_ReZ_ohm": 118.64346870043887,
+   "max_ReZ_ohm": 128.5383380669334,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 121.1244632641525,
+    "min_ReZ_ohm": 112.32542899828384
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 119.97117406101218,
+    "min_ReZ_ohm": 111.33699816599551
+   }
+  },
+  "f05c_ssm40_unpowered_recessive": {
+   "low_frequency_ohm": 128.5424687263857,
+   "min_ReZ_ohm": 119.09941861506246,
+   "max_ReZ_ohm": 128.5424687263857,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 121.12813115964703,
+    "min_ReZ_ohm": 112.73309480084774
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 119.97477244010068,
+    "min_ReZ_ohm": 111.73736393132022
+   }
+  },
+  "f05c_tt85_empty_dominant": {
+   "low_frequency_ohm": 113.13343407659447,
+   "min_ReZ_ohm": 112.24984986387298,
+   "max_ReZ_ohm": 114.2928265072346,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.35015246024099,
+    "min_ReZ_ohm": 106.56296704787025
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.44327139588943,
+    "min_ReZ_ohm": 105.67058589502757
+   }
+  },
+  "f05c_tt85_full_dominant": {
+   "low_frequency_ohm": 113.18939410495186,
+   "min_ReZ_ohm": 112.2818336036063,
+   "max_ReZ_ohm": 114.78372551940329,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.40053619383185,
+    "min_ReZ_ohm": 106.59744786577575
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.49280725765287,
+    "min_ReZ_ohm": 105.70540040689181
+   }
+  },
+  "f05c_tt85_harvesting": {
+   "low_frequency_ohm": 113.04685000553323,
+   "min_ReZ_ohm": 110.1264349233698,
+   "max_ReZ_ohm": 113.62734525648068,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.27219128283642,
+    "min_ReZ_ohm": 104.64903662478162
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.36662139739168,
+    "min_ReZ_ohm": 103.78857950588353
+   }
+  },
+  "f05c_tt85_low_reserve_dominant": {
+   "low_frequency_ohm": 113.09671238213495,
+   "min_ReZ_ohm": 111.44205428743173,
+   "max_ReZ_ohm": 113.99088717782423,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 107.31708861824225,
+    "min_ReZ_ohm": 105.83277050612669
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 106.41076374822292,
+    "min_ReZ_ohm": 104.95226804999453
+   }
+  },
+  "f05c_tt85_quiet_full": {
+   "low_frequency_ohm": 127.4065493859124,
+   "min_ReZ_ohm": 116.30875485242984,
+   "max_ReZ_ohm": 127.4065493859124,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 120.11895803580485,
+    "min_ReZ_ohm": 110.2445116597357
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 118.98464757698714,
+    "min_ReZ_ohm": 109.29435988872928
+   }
+  },
+  "f05c_tt85_quiet_normal": {
+   "low_frequency_ohm": 127.40411457549129,
+   "min_ReZ_ohm": 116.79317461013333,
+   "max_ReZ_ohm": 127.40411457549129,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 120.11679379636415,
+    "min_ReZ_ohm": 110.67093901830204
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 118.98252401893677,
+    "min_ReZ_ohm": 109.71211592282265
+   }
+  },
+  "f05c_tt85_unpowered_recessive": {
+   "low_frequency_ohm": 127.40654939447123,
+   "min_ReZ_ohm": 116.74140565424032,
+   "max_ReZ_ohm": 127.40654939447123,
+   "with_2100_ohm": {
+    "low_frequency_ohm": 120.1189580429774,
+    "min_ReZ_ohm": 110.622915194419
+   },
+   "with_1800_ohm": {
+    "low_frequency_ohm": 118.9846475839584,
+    "min_ReZ_ohm": 109.66468402524595
+   }
+  }
+ }
+}

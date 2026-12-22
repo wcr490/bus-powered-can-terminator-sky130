@@ -1,0 +1,135 @@
+{
+ "method": "Board resistor RBASE chosen for ISO 11898-2 (100-130 ohm): checks on fix_03 with only RBASE changed.\nProtocol: research/can_term/can_term/protocol.md, amendment 3 (pass rules written before the runs).\n\n  held   14 held decks (TT 27 and -40 C, fix_03): the terminal include is the only change. Resistance from DC (dominant) and\n         Re Z over the 437 AC points; the other original gates are re-evaluated by tools/analyze_held as in held150.\n  ports  tools/can_term/can_term.py decks with the fix_03 terminal, RBASE changed, same line faults\n         -> research/can_term/rb<R>_boards.json (also run at 133.108 to separate terminal version from resistor)\n  votes  nominal votes of the extracted final cell at these ports (tools/can_term/postlayout.py, tag suffix _rb<R>)\nEach run takes .runtime/heavy.lock, so the sizing queue and these runs alternate; only one runs at a time.\nusage: rb_select.py <R_ohm> held|ports|votes|summary   -> research/can_term/rb_select_<R>.json",
+ "RBASE_ohm": 130.0,
+ "votes": {
+  "fs-40 full128 high": {
+   "grade": "high",
+   "ok": true,
+   "weakest_mV": 2.540706667032655,
+   "lp_ln_mV": [
+    53.23580556688534,
+    -2.540706667032655
+   ],
+   "rz": 34.329067596191024,
+   "open_V": 1.157023107715672,
+   "drop_mV": [
+    13.5941491080398,
+    13.594159363392588
+   ],
+   "source": "research/can_term/a/postlayout/pl_pex_final_fsm40_rcr_full128_none_high_rb130.json"
+  },
+  "tt-40 full128 high": {
+   "grade": "high",
+   "ok": true,
+   "weakest_mV": 20.17756248479263,
+   "lp_ln_mV": [
+    76.28639465277377,
+    -20.17756248479263
+   ],
+   "rz": 33.30043305024642,
+   "open_V": 1.171203317158286,
+   "drop_mV": [
+    14.305926500872257,
+    14.305952224316965
+   ],
+   "source": "research/can_term/a/postlayout/pl_pex_final_ttm40_rcr_full128_none_high_rb130.json"
+  },
+  "ss-40 down124 high": {
+   "grade": "high",
+   "ok": true,
+   "weakest_mV": 10.290216173904687,
+   "lp_ln_mV": [
+    54.85579822084452,
+    -10.290216173904687
+   ],
+   "rz": 34.91972005695741,
+   "open_V": 1.1831116905572778,
+   "drop_mV": [
+    14.017763633187963,
+    14.017776366534118
+   ],
+   "source": "research/can_term/a/postlayout/pl_pex_final_ssm40_rcr_down124_none_high_rb130.json"
+  },
+  "ff85 full128 low": {
+   "grade": "low",
+   "ok": true,
+   "weakest_mV": 11.442406121418003,
+   "lp_ln_mV": [
+    -11.442406121418003,
+    47.07753326743336
+   ],
+   "rz": 18.659628648443455,
+   "open_V": 1.23013140101559,
+   "drop_mV": [
+    9.876848557468065,
+    9.876867077859064
+   ],
+   "source": "research/can_term/a/postlayout/pl_pex_final_ff85_rcr_full128_none_low_rb130.json"
+  },
+  "tt27 full128 high": {
+   "grade": "high",
+   "ok": true,
+   "weakest_mV": 38.449411493158166,
+   "lp_ln_mV": [
+    83.33923852766179,
+    -38.449411493158166
+   ],
+   "rz": 33.50829161135748,
+   "open_V": 1.153789290123673,
+   "drop_mV": [
+    15.292041698601322,
+    15.292070877436004
+   ],
+   "source": "research/can_term/a/postlayout/pl_pex_final_tt27_rcr_full128_down124_none_rb130.json"
+  },
+  "tt27 down124 high": {
+   "grade": "high",
+   "ok": true,
+   "weakest_mV": 35.48664502957344,
+   "lp_ln_mV": [
+    81.9177341411581,
+    -35.48664502957344
+   ],
+   "rz": 33.51678162068852,
+   "open_V": 1.153817875004885,
+   "drop_mV": [
+    15.126937647301997,
+    15.126965354421484
+   ],
+   "source": "research/can_term/a/postlayout/pl_pex_final_tt27_rcr_full128_down124_none_rb130.json"
+  },
+  "tt27 full128 low": {
+   "grade": "low",
+   "ok": true,
+   "weakest_mV": 29.963919710816356,
+   "lp_ln_mV": [
+    -29.963919710816356,
+    90.30001700791424
+   ],
+   "rz": 17.826102305500715,
+   "open_V": 1.2420687654463667,
+   "drop_mV": [
+    8.796213388387208,
+    8.79622935442903
+   ],
+   "source": "research/can_term/a/postlayout/pl_pex_final_tt27_rcr_full128_down124_none_rb130.json"
+  },
+  "tt27 down124 low": {
+   "grade": "low",
+   "ok": true,
+   "weakest_mV": 32.39648749067226,
+   "lp_ln_mV": [
+    -32.39648749067226,
+    89.91344759977515
+   ],
+   "rz": 17.82990033904929,
+   "open_V": 1.2421001646443,
+   "drop_mV": [
+    8.694542639059444,
+    8.694557503535316
+   ],
+   "source": "research/can_term/a/postlayout/pl_pex_final_tt27_rcr_full128_down124_none_rb130.json"
+  }
+ },
+ "votes_pass": true
+}

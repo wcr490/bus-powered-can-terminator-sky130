@@ -1,0 +1,72 @@
+* Powered locally between VDD and RET. HI is the voltage seen at this CAN terminal.
+* The two held nodes see matched reset switches, capacitors and comparator inputs.
+.subckt can_term A Y VDD RET
+XP Y A VDD VDD sky130_fd_pr__pfet_01v8 w=.84 l=.5 ad=.2436 as=.2436 pd=2.26 ps=2.26
+XN Y A RET RET sky130_fd_pr__nfet_01v8 w=.42 l=.5 ad=.1218 as=.1218 pd=1.42 ps=1.42
+.ends can_term
+.subckt can_term A Y VP BULK RET
+XP Y A VP BULK sky130_fd_pr__pfet_01v8_lvt w=.84 l=.5 ad=.2436 as=.2436 pd=2.26 ps=2.26
+XN Y A RET RET sky130_fd_pr__nfet_01v8_lvt w=.42 l=.5 ad=.1218 as=.1218 pd=1.42 ps=1.42
+.ends can_term
+.subckt can_term A B G GB VDD RET
+XP A GB B VDD sky130_fd_pr__pfet_01v8 w=.84 l=.5 ad=.2436 as=.2436 pd=2.26 ps=2.26
+XN A G B RET sky130_fd_pr__nfet_01v8 w=.42 l=.5 ad=.1218 as=.1218 pd=1.42 ps=1.42
+.ends can_term
+.subckt can_term REF CMD K VDD RET
+XI CMD CB VDD RET can_term
+XT K REF CMD CB VDD RET can_term
+XN K CB RET RET sky130_fd_pr__nfet_01v8 w=.42 l=.5 ad=.1218 as=.1218 pd=1.42 ps=1.42
+.ends can_term
+.subckt can_term HI REF VDD RET ARM TRACK STEP9 STEP11 EVAL QP QM
+XIARM ARM ARMB VDD RET can_term
+XAZHEAD AZV ARMB VDD VDD sky130_fd_pr__pfet_01v8 w=4 l=.5 ad=1.16 as=1.16 pd=8.58 ps=8.58
+XITR TRACK TRACKB VDD RET can_term
+* The large port capacitors stay rail-clamped throughout idle and track.
+XAP AP TRACKB VDD VDD sky130_fd_pr__pfet_01v8 w=4 l=.5 ad=1.16 as=1.16 pd=8.58 ps=8.58
+XHOLDP AP ARM VDD VDD sky130_fd_pr__pfet_01v8 w=4 l=.5 ad=1.16 as=1.16 pd=8.58 ps=8.58
+XACCP AP GP sky130_fd_pr__cap_mim_m3_1 w=17.5 l=7.2
+XPREP GP OP AZV VDD RET can_term
+XFBP GP OP TRACK TRACKB VDD RET can_term
+XIDLEP GP OP ARMB ARM VDD RET can_term
+XLEVELP OP LP sky130_fd_pr__cap_mim_m3_1 w=7.33 l=9.81
+XRESETP LP TRACKB VDD VDD sky130_fd_pr__pfet_01v8 w=4 l=.5 ad=1.16 as=1.16 pd=8.58 ps=8.58
+XPPARK LP ARM VDD VDD sky130_fd_pr__pfet_01v8 w=.84 l=.5 ad=.2436 as=.2436 pd=2.26 ps=2.26
+XAN AN TRACKB VDD VDD sky130_fd_pr__pfet_01v8 w=4 l=.5 ad=1.16 as=1.16 pd=8.58 ps=8.58
+XHOLDN AN ARM VDD VDD sky130_fd_pr__pfet_01v8 w=4 l=.5 ad=1.16 as=1.16 pd=8.58 ps=8.58
+XACCN AN GN sky130_fd_pr__cap_mim_m3_1 w=17.5 l=7.2
+XPREN GN ON AZV VDD RET can_term
+XFBN GN ON TRACK TRACKB VDD RET can_term
+XIDLEN GN ON ARMB ARM VDD RET can_term
+XLEVELN ON LN sky130_fd_pr__cap_mim_m3_1 w=7.33 l=9.81
+XRESETN LN TRACKB VDD VDD sky130_fd_pr__pfet_01v8 w=4 l=.5 ad=1.16 as=1.16 pd=8.58 ps=8.58
+XNPARK LN ARM VDD VDD sky130_fd_pr__pfet_01v8 w=.84 l=.5 ad=.2436 as=.2436 pd=2.26 ps=2.26
+XCS AP HI sky130_fd_pr__cap_mim_m3_1 w=15.83 l=15.83
+XCD AN RET sky130_fd_pr__cap_mim_m3_1 w=16.035 l=16.035
+XK9 REF STEP9 K9 VDD RET can_term
+XK11 REF STEP11 K11 VDD RET can_term
+XCP9 AP K9 sky130_fd_pr__cap_mim_m3_1 w=3.085 l=3.085
+XCN9 AN K9 sky130_fd_pr__cap_mim_m3_1 w=2 l=2
+XCP11 AP K11 sky130_fd_pr__cap_mim_m3_1 w=3.275 l=3.275
+XCN11 AN K11 sky130_fd_pr__cap_mim_m3_1 w=2 l=2
+* Differential dynamic latch. QP high and QM low indicates the larger drop.
+* A_LATCH_V4 (user StrongARM, repo commit c6b6823): split input quad, L=0.2 regeneration/precharge/tail, decap, dummies
+XIP DP LN T RET sky130_fd_pr__nfet_01v8 w=2 l=0.5 ad=0.58 as=0.58 pd=4.58 ps=4.58
+XIP_2 DP LN T RET sky130_fd_pr__nfet_01v8 w=2 l=0.5 ad=0.58 as=0.58 pd=4.58 ps=4.58
+XIN DN LP T RET sky130_fd_pr__nfet_01v8 w=2 l=0.5 ad=0.58 as=0.58 pd=4.58 ps=4.58
+XIN_2 DN LP T RET sky130_fd_pr__nfet_01v8 w=2 l=0.5 ad=0.58 as=0.58 pd=4.58 ps=4.58
+XNLP QP QM DP RET sky130_fd_pr__nfet_01v8 w=2 l=0.2 ad=0.58 as=0.58 pd=4.58 ps=4.58
+XNLN QM QP DN RET sky130_fd_pr__nfet_01v8 w=2 l=0.2 ad=0.58 as=0.58 pd=4.58 ps=4.58
+XTAIL T EVAL RET RET sky130_fd_pr__nfet_01v8 w=4 l=0.2 ad=1.16 as=1.16 pd=8.58 ps=8.58
+XDECAP_T RET VDD RET RET sky130_fd_pr__nfet_01v8 w=4.08 l=0.65 ad=1.1832 as=1.1832 pd=8.74 ps=8.74
+XDECAP_B RET VDD RET RET sky130_fd_pr__nfet_01v8 w=4.08 l=0.65 ad=1.1832 as=1.1832 pd=8.74 ps=8.74
+XDUMN_TL RET RET RET RET sky130_fd_pr__nfet_01v8 w=1 l=0.2 ad=0.29 as=0.29 pd=2.58 ps=2.58
+XDUMN_TR RET RET RET RET sky130_fd_pr__nfet_01v8 w=1 l=0.2 ad=0.29 as=0.29 pd=2.58 ps=2.58
+XPDN DN EVAL VDD VDD sky130_fd_pr__pfet_01v8 w=1.68 l=0.2 ad=0.4872 as=0.4872 pd=3.94 ps=3.94
+XPDP DP EVAL VDD VDD sky130_fd_pr__pfet_01v8 w=1.68 l=0.2 ad=0.4872 as=0.4872 pd=3.94 ps=3.94
+XPQN QM EVAL VDD VDD sky130_fd_pr__pfet_01v8 w=1.68 l=0.2 ad=0.4872 as=0.4872 pd=3.94 ps=3.94
+XPQP QP EVAL VDD VDD sky130_fd_pr__pfet_01v8 w=1.68 l=0.2 ad=0.4872 as=0.4872 pd=3.94 ps=3.94
+XPLN QM QP VDD VDD sky130_fd_pr__pfet_01v8 w=1.68 l=0.2 ad=0.4872 as=0.4872 pd=3.94 ps=3.94
+XPLP QP QM VDD VDD sky130_fd_pr__pfet_01v8 w=1.68 l=0.2 ad=0.4872 as=0.4872 pd=3.94 ps=3.94
+XDUMP_TR VDD VDD VDD VDD sky130_fd_pr__pfet_01v8 w=1.68 l=0.2 ad=0.4872 as=0.4872 pd=3.94 ps=3.94
+XDUMP_BR VDD VDD VDD VDD sky130_fd_pr__pfet_01v8 w=1.68 l=0.2 ad=0.4872 as=0.4872 pd=3.94 ps=3.94
+.ends can_term

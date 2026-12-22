@@ -1,0 +1,1420 @@
+* NGSPICE file created from can_terminator_harvester_FLAT.ext - technology: sky130A
+
+.subckt can_terminator_harvester_FLAT ST_DIE FULL ACT_OK NOK OK BEPAD CLK_IN MON_RET
++ REF LOCAL HC_IN SENSE PD_DIE DUMP LC_DIE
+X0 LOCAL a_81549_84922# ACT_OK LOCAL sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=0.5
+X1 SENSE a_70064_31197# a_71358_22906# SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=2.9 pd=20.58 as=2.9 ps=20.58 w=10 l=0.5
+X2 a_22289_13010# a_12254_32780# a_6198_8220# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=4
+X3 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X4 REF a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X5 LC_DIE LC_DIE LC_DIE sky130_fd_pr__pnp_05v5_W0p68L0p68
+X6 a_49511_59754# a_50071_53120# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=26.04
+X7 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X8 a_22289_13010# a_11755_29308# a_20362_4597# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X9 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X10 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X11 LC_DIE LC_DIE LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=357.85999 ps=2.59386k w=1 l=4
+X12 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X13 a_5830_63724# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X14 a_5830_63724# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X15 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X16 LOCAL a_82035_86817# a_81549_84922# LOCAL sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.1218 ps=1.13 w=0.84 l=0.5
+X17 a_5830_63724# a_6726_52688# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X18 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X19 a_6198_8220# a_20362_4597# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X20 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X21 a_83023_86071# a_81728_80598# LOCAL LOCAL sky130_fd_pr__pfet_01v8 ad=0.1218 pd=1.13 as=0.2436 ps=2.26 w=0.84 l=0.5
+X22 LC_DIE LC_DIE LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0 ps=0 w=1 l=4
+X23 a_20362_4597# a_11755_29308# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=4
+X24 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X25 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X26 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X27 a_7526_53796# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X28 a_7526_53796# a_6726_53708# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X29 a_6668_52776# a_8214_48067# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X30 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X31 a_22670_71636# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X32 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=306.25739 ps=2.3302k w=4 l=8
+X33 a_71358_22906# a_70064_31197# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=2.9 pd=20.58 as=2.9 ps=20.58 w=10 l=0.5
+X34 LC_DIE LC_DIE LC_DIE sky130_fd_pr__pnp_05v5_W0p68L0p68
+X35 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=11.2
+X36 a_20362_4597# a_11755_29308# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X37 LC_DIE LC_DIE a_35156_55530# sky130_fd_pr__pnp_05v5_W0p68L0p68
+X38 LC_DIE a_35436_58507# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=41.395
+X39 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X40 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X41 a_22289_13010# a_11755_29308# a_20362_4597# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X42 LC_DIE a_52342_67171# a_54213_69160# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.145 pd=1.29 as=0.145 ps=1.29 w=1 l=4
+X43 LC_DIE LC_DIE LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0 ps=0 w=1 l=4
+X44 a_5830_63724# a_6726_52688# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X45 a_22289_13010# a_11755_29308# a_20362_4597# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X46 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X47 a_71358_22906# a_70064_31197# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=2.9 pd=20.58 as=2.9 ps=20.58 w=10 l=0.5
+X48 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X49 a_5830_63724# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X50 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X51 a_7526_53796# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X52 a_7526_53796# a_6726_53708# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X53 a_7526_53796# a_6726_53708# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X54 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X55 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X56 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X57 a_6726_53708# a_29416_51289# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=77.485
+X58 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X59 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X60 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X61 a_22670_72736# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X62 a_7526_53796# a_6726_53708# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X63 a_84211_86159# a_84111_86071# MON_RET MON_RET sky130_fd_pr__nfet_01v8 ad=0.0609 pd=0.71 as=0.1218 ps=1.42 w=0.42 l=0.5
+X64 a_82666_80601# a_84126_80504# a_83446_81215# MON_RET sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.5
+X65 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X66 LOCAL a_84211_86817# a_84111_86071# LOCAL sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.1218 ps=1.13 w=0.84 l=0.5
+X67 a_23396_67187# LC_DIE LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=51.615
+X68 a_22289_13010# a_12254_32780# a_6198_8220# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X69 a_5830_63724# a_6726_52688# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X70 a_52342_64931# a_62573_65211# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=49.15
+X71 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X72 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=11.2
+X73 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X74 LC_DIE LC_DIE a_35156_55530# sky130_fd_pr__pnp_05v5_W0p68L0p68
+X75 a_22670_72736# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X76 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X77 a_74721_57417# a_76569_48419# MON_RET sky130_fd_pr__res_xhigh_po_0p69 l=42.99
+X78 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X79 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X80 LOCAL a_82579_86817# a_82479_86071# LOCAL sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.1218 ps=1.13 w=0.84 l=0.5
+X81 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X82 a_52440_30477# a_70064_31197# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=86.115
+X83 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X84 SENSE a_20362_4597# a_20362_4597# SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X85 a_5830_63724# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X86 LC_DIE LC_DIE LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0 ps=0 w=1 l=4
+X87 a_28016_67187# a_31656_51289# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=77.485
+X88 a_81318_59883# a_81938_50753# MON_RET sky130_fd_pr__res_xhigh_po_0p35 l=43.65
+X89 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=0.5
+X90 a_20596_67187# a_20316_56463# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=51.615
+X91 ST_DIE a_50979_79922# FULL ST_DIE sky130_fd_pr__pfet_01v8 ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=0.5
+X92 a_84269_86071# a_81728_80598# LOCAL LOCAL sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=0.5
+X93 a_22670_72736# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X94 LC_DIE LC_DIE LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=19.2
+X95 a_7526_53796# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X96 LC_DIE LC_DIE LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0 ps=0 w=1 l=4
+X97 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X98 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X99 a_22670_72736# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X100 LOCAL a_78857_79141# a_74056_59077# LOCAL sky130_fd_pr__pfet_01v8_lvt ad=0.1218 pd=1.13 as=0.2436 ps=2.26 w=0.84 l=0.5
+X101 LOCAL a_83123_86817# a_83023_86071# LOCAL sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.1218 ps=1.13 w=0.84 l=0.5
+X102 a_5830_63724# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X103 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X104 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X105 a_83181_86071# a_82479_84922# LOCAL LOCAL sky130_fd_pr__pfet_01v8 ad=0.1218 pd=1.13 as=0.2436 ps=2.26 w=0.84 l=0.5
+X106 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X107 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X108 a_22670_71636# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X109 a_5830_63724# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X110 REF a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X111 a_51609_78388# LC_DIE sky130_fd_pr__cap_mim_m3_1 l=5 w=5
+X112 a_7526_53796# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X113 LC_DIE LC_DIE LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0 ps=0 w=1 l=4
+X114 a_22670_72736# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X115 a_52440_30477# SENSE LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=86.115
+X116 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X117 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X118 SENSE a_20362_4597# a_6198_8220# SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X119 a_81549_84922# a_81728_80598# LOCAL LOCAL sky130_fd_pr__pfet_01v8 ad=0.1218 pd=1.13 as=0.2436 ps=2.26 w=0.84 l=0.5
+X120 LOCAL a_73280_80606# a_74953_80669# LOCAL sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=0.5
+X121 a_20362_4597# a_11755_29308# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X122 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X123 a_83667_86817# a_83725_86071# a_83667_86159# MON_RET sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.0609 ps=0.71 w=0.42 l=0.5
+X124 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X125 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X126 a_22670_72736# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X127 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X128 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X129 a_22670_72736# a_28296_51289# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=77.485
+X130 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X131 a_22670_72736# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X132 a_81318_59883# a_80698_50753# MON_RET sky130_fd_pr__res_xhigh_po_0p35 l=43.65
+X133 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X134 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X135 LC_DIE LC_DIE LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0 ps=0 w=1 l=4
+X136 a_52342_66051# a_62573_66331# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=49.15
+X137 a_22289_13010# a_11755_29308# a_20362_4597# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=4
+X138 MON_RET a_73280_80606# a_74060_80606# MON_RET sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.5
+X139 LOCAL a_71866_82091# a_73280_80606# LOCAL sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=0.5
+X140 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=11.2
+X141 a_22289_13010# a_11755_29308# a_20362_4597# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X142 LC_DIE LC_DIE a_35156_55530# sky130_fd_pr__pnp_05v5_W0p68L0p68
+X143 LC_DIE LC_DIE LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0 ps=0 w=1 l=4
+X144 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X145 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X146 a_6198_8220# a_12254_32780# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=4
+X147 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X148 a_19476_67187# a_19756_56463# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=51.615
+X149 LC_DIE LC_DIE LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0 ps=0 w=1 l=4
+X150 a_7526_53796# a_6726_53708# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X151 a_75953_57417# a_77185_48418# MON_RET sky130_fd_pr__res_xhigh_po_0p69 l=42.99
+X152 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X153 a_6165_84509# a_6365_75379# LC_DIE sky130_fd_pr__res_xhigh_po_0p35 l=43.65
+X154 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X155 SENSE a_20362_4597# a_6198_8220# SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X156 a_79447_80598# a_77867_80682# MON_RET MON_RET sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.5
+X157 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=11.2
+X158 a_7526_53796# a_6726_53708# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X159 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X160 LC_DIE a_5428_2106# DUMP LC_DIE sky130_fd_pr__nfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X161 a_22289_13010# a_12254_32780# a_6198_8220# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X162 a_22670_72736# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X163 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=11.2
+X164 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=11.2
+X165 LC_DIE LC_DIE LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0 ps=0 w=1 l=4
+X166 a_22670_71636# a_27736_51289# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=77.485
+X167 a_74105_57417# a_72873_48418# MON_RET sky130_fd_pr__res_xhigh_po_0p69 l=42.99
+X168 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X169 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=0.5
+X170 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X171 LC_DIE a_50979_79922# FULL LC_DIE sky130_fd_pr__nfet_01v8 ad=0.58 pd=4.58 as=0.58 ps=4.58 w=2 l=0.5
+X172 REF a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X173 a_5830_63724# a_6726_52688# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X174 LC_DIE LC_DIE LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0 ps=0 w=1 l=4
+X175 a_7526_53796# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X176 LC_DIE LC_DIE LC_DIE sky130_fd_pr__pnp_05v5_W0p68L0p68
+X177 LC_DIE a_51167_82225# FULL LC_DIE sky130_fd_pr__nfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=0.5
+X178 a_72798_60077# a_72856_59980# a_74056_59077# LOCAL sky130_fd_pr__pfet_01v8_lvt ad=0.7308 pd=5.62 as=0.3654 ps=2.81 w=2.52 l=6
+X179 a_7526_53796# a_6726_53708# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X180 a_82579_85761# a_82479_84922# MON_RET MON_RET sky130_fd_pr__nfet_01v8 ad=0.0609 pd=0.71 as=0.1218 ps=1.42 w=0.42 l=0.5
+X181 MON_RET a_72798_60077# a_72798_60077# MON_RET sky130_fd_pr__nfet_01v8 ad=0.1827 pd=1.55 as=0.3654 ps=3.1 w=1.26 l=6
+X182 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X183 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X184 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=11.2
+X185 LC_DIE LC_DIE LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0 ps=0 w=1 l=4
+X186 a_5365_84509# a_5165_75379# LC_DIE sky130_fd_pr__res_xhigh_po_0p35 l=43.65
+X187 a_22670_72736# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X188 a_5830_63724# a_6726_52688# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X189 LC_DIE LC_DIE a_35156_55530# sky130_fd_pr__pnp_05v5_W0p68L0p68
+X190 LC_DIE LC_DIE LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=49.15
+X191 a_11755_29308# HC_IN LC_DIE sky130_fd_pr__res_xhigh_po_5p73 l=183.545
+X192 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X193 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X194 a_22670_71636# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X195 a_22289_13010# a_11755_29308# a_20362_4597# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X196 DUMP a_5428_2106# LC_DIE LC_DIE sky130_fd_pr__nfet_g5v0d10v5 ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=0.5
+X197 a_5428_2106# a_15493_2169# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=21.425
+X198 LC_DIE LC_DIE LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0 ps=0 w=1 l=4
+X199 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=0.5
+X200 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X201 LC_DIE LC_DIE a_35156_55530# sky130_fd_pr__pnp_05v5_W0p68L0p68
+X202 LOCAL a_74953_80669# a_76513_80669# LOCAL sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=0.5
+X203 a_7526_53796# a_6726_53708# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X204 a_22670_71636# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X205 a_51191_58728# a_52311_53120# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=26.04
+X206 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X207 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X208 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X209 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X210 a_5830_63724# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X211 a_50631_59754# a_51751_52093# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=36.3
+X212 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X213 a_86646_81215# a_74060_80606# a_85866_81215# MON_RET sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.5
+X214 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=11.2
+X215 a_4165_84509# a_4365_75379# LC_DIE sky130_fd_pr__res_xhigh_po_0p35 l=43.65
+X216 a_20362_4597# a_11755_29308# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X217 a_22289_13010# a_12254_32780# a_6198_8220# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X218 a_71866_82091# a_75791_80572# MON_RET sky130_fd_pr__res_xhigh_po_0p69 l=86.115
+X219 a_22670_72736# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X220 a_20362_4597# a_20362_4597# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X221 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X222 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X223 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=11.2
+X224 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X225 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=0.5
+X226 LC_DIE LC_DIE LC_DIE sky130_fd_pr__pnp_05v5_W0p68L0p68
+X227 LC_DIE LC_DIE LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0 ps=0 w=1 l=4
+X228 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X229 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X230 a_82579_86817# a_82479_86071# LOCAL LOCAL sky130_fd_pr__pfet_01v8 ad=0.1218 pd=1.13 as=0.2436 ps=2.26 w=0.84 l=0.5
+X231 a_75791_80572# a_84126_80504# MON_RET MON_RET sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.5
+X232 a_22670_72736# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X233 a_22670_72736# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X234 LC_DIE LC_DIE LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=51.615
+X235 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X236 SENSE a_20362_4597# a_20362_4597# SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X237 LC_DIE LC_DIE LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=19.2
+X238 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X239 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X240 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X241 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X242 a_22289_13010# a_12254_32780# a_6198_8220# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X243 LC_DIE LC_DIE LC_DIE sky130_fd_pr__pnp_05v5_W0p68L0p68
+X244 REF a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X245 REF a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X246 a_80168_80598# a_79447_80598# LOCAL LOCAL sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=0.5
+X247 LC_DIE a_52342_67171# a_54213_69160# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.145 pd=1.29 as=0.145 ps=1.29 w=1 l=4
+X248 a_5830_63724# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X249 a_23396_67187# a_20876_56463# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=51.615
+X250 a_8214_48067# a_36578_47971# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=86.115
+X251 a_87472_70409# a_88092_61279# MON_RET sky130_fd_pr__res_xhigh_po_0p35 l=43.65
+X252 a_6198_8220# HC_IN sky130_fd_pr__cap_mim_m3_2 l=28.26 w=28.26
+X253 a_20362_4597# a_20362_4597# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=2
+X254 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X255 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X256 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=11.2
+X257 REF a_35436_58507# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=41.395
+X258 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X259 DUMP a_5428_2106# LC_DIE LC_DIE sky130_fd_pr__nfet_g5v0d10v5 ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=0.5
+X260 SENSE a_20362_4597# a_6198_8220# SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=2
+X261 a_22670_71636# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X262 a_6726_52688# a_31096_51289# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=77.485
+X263 a_54213_69160# a_49511_59754# a_56729_71724# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.145 pd=1.29 as=0.145 ps=1.29 w=1 l=4
+X264 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=11.2
+X265 a_25636_67187# a_19756_56463# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=51.615
+X266 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X267 a_35156_55530# a_35436_51289# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=19.2
+X268 a_72798_60077# a_72856_59980# a_74056_59077# LOCAL sky130_fd_pr__pfet_01v8_lvt ad=0.7308 pd=5.62 as=0.3654 ps=2.81 w=2.52 l=6
+X269 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X270 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X271 a_5830_63724# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X272 SENSE a_20362_4597# a_20362_4597# SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X273 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X274 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X275 LC_DIE a_50979_79922# FULL LC_DIE sky130_fd_pr__nfet_01v8 ad=0.58 pd=4.58 as=0.58 ps=4.58 w=2 l=0.5
+X276 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X277 REF a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X278 a_22836_67187# a_21436_56463# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=51.615
+X279 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X280 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X281 a_22289_13010# a_11755_29308# a_20362_4597# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X282 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=0.5
+X283 a_22289_13010# a_11755_29308# a_20362_4597# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X284 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=0.5
+X285 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=0.5
+X286 a_82579_88059# a_81728_80598# MON_RET MON_RET sky130_fd_pr__nfet_01v8 ad=0.0609 pd=0.71 as=0.1218 ps=1.42 w=0.42 l=0.5
+X287 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X288 a_84211_85761# a_83023_84922# MON_RET MON_RET sky130_fd_pr__nfet_01v8 ad=0.0609 pd=0.71 as=0.1218 ps=1.42 w=0.42 l=0.5
+X289 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=11.2
+X290 LC_DIE LC_DIE a_35156_55530# sky130_fd_pr__pnp_05v5_W0p68L0p68
+X291 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X292 ST_DIE a_50979_79922# FULL ST_DIE sky130_fd_pr__pfet_01v8 ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=0.5
+X293 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=11.2
+X294 LC_DIE LC_DIE LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0 ps=0 w=1 l=4
+X295 LC_DIE a_29976_51289# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=77.485
+X296 LC_DIE LC_DIE LC_DIE sky130_fd_pr__pnp_05v5_W0p68L0p68
+X297 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X298 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=0.5
+X299 a_20362_4597# a_11755_29308# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X300 SENSE a_20362_4597# a_6198_8220# SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X301 REF a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X302 LC_DIE a_56729_71724# a_51609_78388# LC_DIE sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.5
+X303 a_7526_53796# a_6726_53708# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X304 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=4
+X305 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X306 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X307 a_7526_53796# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X308 a_7526_53796# a_6726_53708# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X309 MON_RET a_72798_60077# a_72798_59077# MON_RET sky130_fd_pr__nfet_01v8 ad=0.1827 pd=1.55 as=0.3654 ps=3.1 w=1.26 l=6
+X310 a_6668_52776# a_8214_48067# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X311 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X312 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X313 a_76955_85040# FULL a_76867_85040# MON_RET sky130_fd_pr__nfet_01v8 ad=0.0609 pd=0.71 as=0.1218 ps=1.42 w=0.42 l=0.15
+X314 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X315 a_5830_63724# a_6726_52688# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X316 LC_DIE LC_DIE LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0 ps=0 w=1 l=4
+X317 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=11.2
+X318 a_6198_8220# a_20362_4597# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=2
+X319 LC_DIE LC_DIE LC_DIE sky130_fd_pr__pnp_05v5_W0p68L0p68
+X320 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X321 a_19476_67187# a_6726_53708# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=51.615
+X322 LC_DIE LC_DIE LC_DIE sky130_fd_pr__pnp_05v5_W0p68L0p68
+X323 OK a_76867_85040# LOCAL LOCAL sky130_fd_pr__pfet_01v8_hvt ad=0.0609 pd=0.71 as=0.1218 ps=1.42 w=0.42 l=0.15
+X324 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=11.2
+X325 a_84211_86817# a_84111_86071# LOCAL LOCAL sky130_fd_pr__pfet_01v8 ad=0.1218 pd=1.13 as=0.2436 ps=2.26 w=0.84 l=0.5
+X326 a_22670_72736# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X327 a_22289_13010# a_12254_32780# a_6198_8220# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X328 a_83181_86071# a_83667_86817# a_83667_85761# MON_RET sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.0609 ps=0.71 w=0.42 l=0.5
+X329 a_79447_80598# a_77867_80682# LOCAL LOCAL sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=0.5
+X330 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=4
+X331 REF a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X332 a_21156_67187# a_21436_56463# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=51.615
+X333 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X334 LC_DIE LC_DIE a_35156_55530# sky130_fd_pr__pnp_05v5_W0p68L0p68
+X335 a_5565_75379# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X336 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X337 a_50979_79922# a_51609_78388# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=0.5
+X338 a_52342_63811# a_62573_64091# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=49.15
+X339 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X340 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X341 REF a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X342 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=11.2
+X343 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=0.5
+X344 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=11.2
+X345 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X346 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X347 LC_DIE LC_DIE LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0 ps=0 w=1 l=4
+X348 MON_RET a_51167_82225# a_74879_63176# MON_RET sky130_fd_pr__nfet_01v8 ad=0.0609 pd=0.71 as=0.1218 ps=1.42 w=0.42 l=0.5
+X349 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X350 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X351 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.9744 pd=7.3 as=0 ps=0 w=3.36 l=2
+X352 a_20362_4597# a_11755_29308# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X353 LC_DIE LC_DIE LC_DIE sky130_fd_pr__pnp_05v5_W0p68L0p68
+X354 LOCAL a_74879_63176# a_76867_85040# LOCAL sky130_fd_pr__pfet_01v8_hvt ad=0.1218 pd=1.42 as=0.0609 ps=0.71 w=0.42 l=0.15
+X355 a_22289_13010# a_11755_29308# a_20362_4597# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=4
+X356 a_22670_72736# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X357 FULL a_15493_3361# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=21.425
+X358 a_20362_4597# a_20362_4597# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=2
+X359 LOCAL a_75599_63176# a_75541_64062# LOCAL sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.1218 ps=1.13 w=0.84 l=0.5
+X360 a_18954_48811# a_36578_49091# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=86.115
+X361 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=0.5
+X362 LC_DIE a_5428_2106# DUMP LC_DIE sky130_fd_pr__nfet_g5v0d10v5 ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=0.5
+X363 LC_DIE LC_DIE LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=41.395
+X364 a_6965_84509# a_7165_75379# LC_DIE sky130_fd_pr__res_xhigh_po_0p35 l=43.65
+X365 a_52440_29037# SENSE LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=86.115
+X366 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X367 a_52342_63811# a_62573_63531# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=49.15
+X368 LC_DIE LC_DIE LC_DIE sky130_fd_pr__pnp_05v5_W0p68L0p68
+X369 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=0.5
+X370 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=4
+X371 LOCAL a_83725_86071# a_83667_86817# LOCAL sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.1218 ps=1.13 w=0.84 l=0.5
+X372 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=11.2
+X373 a_5830_63724# a_6726_52688# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X374 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X375 a_74721_57417# a_73489_48419# MON_RET sky130_fd_pr__res_xhigh_po_0p69 l=42.99
+X376 a_22289_13010# a_12254_32780# a_6198_8220# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X377 a_84211_88059# a_81728_80598# MON_RET MON_RET sky130_fd_pr__nfet_01v8 ad=0.0609 pd=0.71 as=0.1218 ps=1.42 w=0.42 l=0.5
+X378 DUMP a_5428_2106# LC_DIE LC_DIE sky130_fd_pr__nfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X379 a_6198_8220# a_20362_4597# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X380 a_22670_71636# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X381 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X382 a_7526_53796# a_6726_53708# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X383 a_18954_48811# a_36578_48531# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=86.115
+X384 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X385 SENSE a_70064_31197# a_71358_22906# SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=2.9 pd=20.58 as=2.9 ps=20.58 w=10 l=0.5
+X386 HC_IN a_6198_8220# sky130_fd_pr__cap_mim_m3_1 l=28.26 w=28.26
+X387 a_6165_84509# a_5965_75379# LC_DIE sky130_fd_pr__res_xhigh_po_0p35 l=43.65
+X388 a_22289_13010# a_12254_32780# a_6198_8220# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X389 a_22670_71636# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X390 a_22670_72736# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X391 a_22670_72736# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X392 a_22289_13010# a_12254_32780# a_6198_8220# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X393 SENSE a_70064_31197# a_71358_22906# SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=2.9 pd=20.58 as=2.9 ps=20.58 w=10 l=0.5
+X394 a_22670_72736# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X395 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X396 a_56729_71724# a_55813_71724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.4872 pd=3.65 as=0.4872 ps=3.65 w=3.36 l=2
+X397 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=0.5
+X398 a_82666_80601# a_81728_80598# LOCAL LOCAL sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=0.5
+X399 a_22670_72736# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X400 a_7526_53796# ST_DIE sky130_fd_pr__cap_mim_m3_1 l=25 w=25
+X401 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X402 a_22289_13010# a_11755_29308# a_20362_4597# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X403 a_7165_75379# a_5565_75379# LC_DIE LC_DIE sky130_fd_pr__nfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=0.5
+X404 a_52342_64931# a_62573_64651# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=49.15
+X405 a_20362_4597# a_20362_4597# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X406 a_4965_84509# a_5165_75379# LC_DIE sky130_fd_pr__res_xhigh_po_0p35 l=43.65
+X407 a_25636_67187# a_6726_53708# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=51.615
+X408 a_6198_8220# a_20362_4597# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=2
+X409 a_22670_72736# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X410 a_7526_53796# a_6726_53708# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X411 a_83123_86159# a_83023_86071# MON_RET MON_RET sky130_fd_pr__nfet_01v8 ad=0.0609 pd=0.71 as=0.1218 ps=1.42 w=0.42 l=0.5
+X412 NOK a_74879_63176# a_77555_85040# MON_RET sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.0609 ps=0.71 w=0.42 l=0.15
+X413 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=0.5
+X414 a_83567_86071# a_83667_86817# a_83667_88059# MON_RET sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.0609 ps=0.71 w=0.42 l=0.5
+X415 a_87472_70409# a_86852_61279# MON_RET sky130_fd_pr__res_xhigh_po_0p35 l=43.65
+X416 a_20362_4597# a_11755_29308# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X417 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=4
+X418 a_5830_63724# a_6726_52688# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X419 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=0.5
+X420 a_7526_53796# a_6726_53708# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X421 a_80168_80598# a_79447_80598# a_80329_81197# MON_RET sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.5
+X422 LC_DIE LC_DIE a_35156_55530# sky130_fd_pr__pnp_05v5_W0p68L0p68
+X423 a_12254_32780# SENSE LC_DIE sky130_fd_pr__res_xhigh_po_5p73 l=178.56
+X424 a_12254_32780# SENSE LC_DIE sky130_fd_pr__res_xhigh_po_5p73 l=178.56
+X425 MON_RET a_76513_80669# a_77867_80682# MON_RET sky130_fd_pr__nfet_01v8 ad=0.58 pd=4.58 as=0.58 ps=4.58 w=2 l=0.5
+X426 ST_DIE a_36578_49651# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=86.115
+X427 a_51167_82225# a_7526_53796# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=8
+X428 a_22670_71636# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X429 REF a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X430 a_21716_67187# LC_DIE LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=51.615
+X431 a_22289_13010# a_12254_32780# a_6198_8220# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X432 a_6198_8220# a_20362_4597# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X433 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X434 a_4165_84509# LC_DIE LC_DIE sky130_fd_pr__res_xhigh_po_0p35 l=43.65
+X435 LC_DIE a_52342_67171# a_54213_69160# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.145 pd=1.29 as=0.145 ps=1.29 w=1 l=4
+X436 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X437 a_20362_4597# a_20362_4597# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X438 a_22670_72736# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X439 a_55813_71724# a_55813_71724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.9744 pd=7.3 as=0.4872 ps=3.65 w=3.36 l=2
+X440 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X441 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X442 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X443 LOCAL a_82035_86817# a_81935_86071# LOCAL sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.1218 ps=1.13 w=0.84 l=0.5
+X444 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X445 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X446 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X447 a_82093_86071# a_82479_84922# LOCAL LOCAL sky130_fd_pr__pfet_01v8 ad=0.1218 pd=1.13 as=0.2436 ps=2.26 w=0.84 l=0.5
+X448 LC_DIE a_48652_83783# a_51709_79255# LC_DIE sky130_fd_pr__nfet_01v8 ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=0.5
+X449 a_22289_13010# a_12254_32780# a_6198_8220# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X450 a_70064_31197# LC_DIE sky130_fd_pr__cap_mim_m3_1 l=28.7 w=28.7
+X451 SENSE a_20362_4597# a_6198_8220# SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X452 LC_DIE LC_DIE a_35156_55530# sky130_fd_pr__pnp_05v5_W0p68L0p68
+X453 a_84211_86817# a_84269_86071# a_84211_86159# MON_RET sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.0609 ps=0.71 w=0.42 l=0.5
+X454 SENSE a_20362_4597# a_6198_8220# SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=2
+X455 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=4
+X456 a_22670_72736# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X457 a_84269_86071# a_75791_80572# LOCAL LOCAL sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=0.5
+X458 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X459 a_6198_8220# HC_IN sky130_fd_pr__cap_mim_m3_2 l=28.26 w=28.26
+X460 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X461 a_82579_86817# a_82637_86071# a_82579_86159# MON_RET sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.0609 ps=0.71 w=0.42 l=0.5
+X462 a_22289_13010# a_12254_32780# a_6198_8220# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X463 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X464 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=0.5
+X465 LC_DIE a_5428_2106# DUMP LC_DIE sky130_fd_pr__nfet_g5v0d10v5 ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=0.5
+X466 LC_DIE LC_DIE a_35156_55530# sky130_fd_pr__pnp_05v5_W0p68L0p68
+X467 LOCAL a_82666_80601# a_83023_84922# LOCAL sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=0.5
+X468 a_23956_67187# a_21436_56463# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=51.615
+X469 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X470 a_20362_4597# a_20362_4597# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X471 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X472 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X473 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X474 LC_DIE LC_DIE a_22670_71636# sky130_fd_pr__pnp_05v5_W0p68L0p68
+X475 LC_DIE LC_DIE LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=41.395
+X476 a_74056_59077# REF a_72798_59077# LOCAL sky130_fd_pr__pfet_01v8_lvt ad=0.3654 pd=2.81 as=0.7308 ps=5.62 w=2.52 l=6
+X477 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=0.5
+X478 SENSE a_20362_4597# a_20362_4597# SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X479 a_83123_86817# a_83181_86071# a_83123_86159# MON_RET sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.0609 ps=0.71 w=0.42 l=0.5
+X480 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X481 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X482 a_84126_80504# CLK_IN LOCAL LOCAL sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=0.5
+X483 REF a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X484 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X485 a_21156_67187# a_19756_56463# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=51.615
+X486 a_22670_71636# a_32216_51289# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=77.485
+X487 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X488 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=0.5
+X489 a_6668_52776# a_8214_48067# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X490 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X491 a_22670_71636# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X492 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X493 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X494 a_5830_63724# a_6726_52688# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X495 LC_DIE LC_DIE a_35156_55530# sky130_fd_pr__pnp_05v5_W0p68L0p68
+X496 a_22670_72736# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X497 LC_DIE LC_DIE LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0 ps=0 w=1 l=4
+X498 a_7526_53796# a_6726_53708# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X499 a_6198_8220# a_20362_4597# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X500 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X501 LC_DIE LC_DIE LC_DIE sky130_fd_pr__pnp_05v5_W0p68L0p68
+X502 a_72798_60077# a_72798_60077# MON_RET MON_RET sky130_fd_pr__nfet_01v8 ad=0.3654 pd=3.1 as=0.1827 ps=1.55 w=1.26 l=6
+X503 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X504 a_22670_71636# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X505 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X506 LC_DIE LC_DIE LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0 ps=0 w=1 l=4
+X507 a_5830_63724# a_6726_52688# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X508 a_5830_63724# a_6726_52688# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X509 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X510 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X511 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X512 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X513 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=11.2
+X514 a_7526_53796# a_6726_53708# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X515 a_20362_4597# a_11755_29308# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X516 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X517 a_83567_86071# a_81728_80598# LOCAL LOCAL sky130_fd_pr__pfet_01v8 ad=0.1218 pd=1.13 as=0.2436 ps=2.26 w=0.84 l=0.5
+X518 a_22289_13010# a_12254_32780# a_6198_8220# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X519 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X520 LC_DIE LC_DIE LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0 ps=0 w=1 l=4
+X521 LC_DIE LC_DIE LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0 ps=0 w=1 l=4
+X522 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X523 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X524 REF a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X525 a_83446_81215# a_73280_80606# a_82666_81215# MON_RET sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.5
+X526 a_22670_71636# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X527 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=0.5
+X528 a_5830_63724# a_6726_52688# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X529 a_6668_52776# a_8214_48067# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X530 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X531 a_81935_86071# a_81728_80598# LOCAL LOCAL sky130_fd_pr__pfet_01v8 ad=0.1218 pd=1.13 as=0.2436 ps=2.26 w=0.84 l=0.5
+X532 a_7526_53796# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X533 LC_DIE LC_DIE LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0 ps=0 w=1 l=4
+X534 a_52342_66051# a_62573_65771# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=49.15
+X535 SENSE a_20362_4597# a_6198_8220# SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X536 a_5830_63724# a_6726_52688# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X537 a_7526_53796# a_6726_53708# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X538 a_51191_58728# a_50071_53120# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=26.04
+X539 a_11755_29308# LC_DIE LC_DIE sky130_fd_pr__res_xhigh_po_5p73 l=68.04
+X540 a_6198_8220# a_12254_32780# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X541 SENSE a_20362_4597# a_20362_4597# SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=2
+X542 REF a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X543 a_22670_72736# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X544 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X545 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X546 a_6198_8220# a_12254_32780# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X547 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=0.5
+X548 a_5830_63724# a_6726_52688# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X549 REF a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X550 a_7526_53796# a_6726_53708# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X551 a_20362_4597# a_20362_4597# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X552 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X553 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X554 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=4
+X555 a_6198_8220# a_20362_4597# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X556 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X557 a_83725_86071# a_83023_84922# LOCAL LOCAL sky130_fd_pr__pfet_01v8 ad=0.1218 pd=1.13 as=0.2436 ps=2.26 w=0.84 l=0.5
+X558 REF a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X559 a_72856_59980# a_72873_48418# MON_RET sky130_fd_pr__res_xhigh_po_0p69 l=42.99
+X560 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X561 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=0.5
+X562 a_22670_72736# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X563 REF a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X564 LC_DIE LC_DIE LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0 ps=0 w=1 l=4
+X565 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X566 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X567 a_75791_80572# a_84126_80504# LOCAL LOCAL sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=0.5
+X568 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X569 a_22670_72736# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X570 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=11.2
+X571 a_75111_81263# a_73280_80606# MON_RET MON_RET sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.5
+X572 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X573 a_78417_57417# LOCAL MON_RET sky130_fd_pr__res_xhigh_po_0p69 l=34.365
+X574 LC_DIE LC_DIE a_35156_55530# sky130_fd_pr__pnp_05v5_W0p68L0p68
+X575 a_79339_71720# OK ACT_OK MON_RET sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.5
+X576 MON_RET a_84269_86071# a_82479_84922# MON_RET sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.5
+X577 LC_DIE LC_DIE LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0 ps=0 w=1 l=4
+X578 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X579 a_20362_4597# a_20362_4597# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X580 a_22670_72736# a_30256_51289# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=77.485
+X581 a_84992_70409# a_84372_61279# MON_RET sky130_fd_pr__res_xhigh_po_0p35 l=43.65
+X582 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X583 REF a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X584 a_7526_53796# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X585 a_52342_67171# a_62573_66891# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=49.15
+X586 LC_DIE a_51167_82225# a_48652_83783# LC_DIE sky130_fd_pr__nfet_01v8 ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=0.5
+X587 a_24516_67187# a_20876_56463# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=51.615
+X588 a_72798_60077# a_72798_60077# MON_RET MON_RET sky130_fd_pr__nfet_01v8 ad=0.3654 pd=3.1 as=0.1827 ps=1.55 w=1.26 l=6
+X589 LC_DIE LC_DIE LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=19.2
+X590 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=4
+X591 SENSE a_20362_4597# a_6198_8220# SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X592 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X593 MON_RET a_71866_82091# a_73280_80606# MON_RET sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.5
+X594 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X595 a_5830_63724# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X596 a_7526_53796# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X597 a_20362_4597# a_11755_29308# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X598 LC_DIE LC_DIE a_35156_55530# sky130_fd_pr__pnp_05v5_W0p68L0p68
+X599 REF a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X600 a_22670_72736# a_32776_51289# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=77.485
+X601 LOCAL a_83667_86817# a_83181_86071# LOCAL sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.1218 ps=1.13 w=0.84 l=0.5
+X602 a_11755_29308# HC_IN LC_DIE sky130_fd_pr__res_xhigh_po_5p73 l=183.545
+X603 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X604 LC_DIE a_5428_2106# DUMP LC_DIE sky130_fd_pr__nfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X605 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X606 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X607 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X608 a_7526_53796# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X609 a_74056_59077# a_72856_59980# a_72798_60077# LOCAL sky130_fd_pr__pfet_01v8_lvt ad=0.3654 pd=2.81 as=0.7308 ps=5.62 w=2.52 l=6
+X610 a_22289_13010# a_12254_32780# a_6198_8220# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X611 HC_IN a_6198_8220# sky130_fd_pr__cap_mim_m3_1 l=28.26 w=28.26
+X612 a_22670_72736# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X613 a_86232_70409# a_86852_61279# MON_RET sky130_fd_pr__res_xhigh_po_0p35 l=43.65
+X614 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X615 a_22670_71636# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X616 a_52440_27597# a_70064_28317# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=86.115
+X617 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X618 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=4
+X619 a_5830_63724# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X620 LC_DIE LC_DIE LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0 ps=0 w=1 l=4
+X621 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X622 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X623 a_6198_8220# HC_IN sky130_fd_pr__cap_mim_m3_2 l=28.26 w=28.26
+X624 REF a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X625 a_6198_8220# a_12254_32780# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X626 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=0.5
+X627 SENSE a_20362_4597# a_20362_4597# SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=2
+X628 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X629 LC_DIE LC_DIE LC_DIE sky130_fd_pr__pnp_05v5_W0p68L0p68
+X630 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X631 a_6198_8220# a_12254_32780# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X632 REF a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X633 LC_DIE LC_DIE a_35156_55530# sky130_fd_pr__pnp_05v5_W0p68L0p68
+X634 a_5830_63724# a_6726_52688# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X635 a_83752_70409# a_84372_61279# MON_RET sky130_fd_pr__res_xhigh_po_0p35 l=43.65
+X636 a_22289_13010# a_11755_29308# a_20362_4597# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X637 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=4
+X638 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X639 a_83123_85761# a_83023_84922# MON_RET MON_RET sky130_fd_pr__nfet_01v8 ad=0.0609 pd=0.71 as=0.1218 ps=1.42 w=0.42 l=0.5
+X640 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X641 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X642 SENSE a_20362_4597# a_20362_4597# SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X643 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X644 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X645 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X646 LOCAL a_78857_79141# a_78167_79212# LOCAL sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=0.5
+X647 REF a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X648 MON_RET a_88092_61279# MON_RET sky130_fd_pr__res_xhigh_po_0p35 l=43.65
+X649 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X650 SENSE a_20362_4597# a_6198_8220# SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X651 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X652 a_7526_53796# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X653 a_7526_53796# a_6726_53708# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X654 REF LC_DIE sky130_fd_pr__cap_mim_m3_1 l=25 w=25
+X655 a_55813_71724# REF a_54213_69160# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.145 ps=1.29 w=1 l=4
+X656 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X657 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X658 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X659 REF a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X660 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=11.2
+X661 LC_DIE LC_DIE LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0 ps=0 w=1 l=4
+X662 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=0.5
+X663 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=11.2
+X664 a_7526_53796# a_6726_53708# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X665 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X666 LC_DIE LC_DIE a_35156_55530# sky130_fd_pr__pnp_05v5_W0p68L0p68
+X667 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X668 ST_DIE a_55813_71724# a_55813_71724# ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.4872 pd=3.65 as=0.9744 ps=7.3 w=3.36 l=2
+X669 a_7526_53796# a_6726_53708# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X670 a_86232_70409# a_85612_61279# MON_RET sky130_fd_pr__res_xhigh_po_0p35 l=43.65
+X671 a_6668_52776# a_8214_48067# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X672 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=4
+X673 a_5830_63724# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X674 LC_DIE LC_DIE LC_DIE sky130_fd_pr__pnp_05v5_W0p68L0p68
+X675 a_48652_83783# a_66275_84527# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=86.115
+X676 a_7526_53796# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X677 a_5830_63724# a_6726_52688# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X678 a_74979_63264# a_74879_63176# LOCAL LOCAL sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=0.5
+X679 a_20362_4597# a_11755_29308# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X680 a_22289_13010# a_11755_29308# a_20362_4597# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X681 MON_RET a_74953_80669# a_76513_80669# MON_RET sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.5
+X682 ST_DIE a_50979_79922# FULL ST_DIE sky130_fd_pr__pfet_01v8 ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=0.5
+X683 a_74953_80669# a_75791_80572# LOCAL LOCAL sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=0.5
+X684 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X685 SENSE a_20362_4597# a_6198_8220# SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X686 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=4
+X687 LC_DIE LC_DIE LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0 ps=0 w=1 l=4
+X688 a_8214_48067# a_8214_48067# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X689 a_85866_81215# a_81728_80598# MON_RET MON_RET sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.5
+X690 REF a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X691 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=11.2
+X692 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X693 a_7526_53796# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X694 SENSE a_20362_4597# a_20362_4597# SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X695 a_83725_86071# a_84211_86817# a_84211_85761# MON_RET sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.0609 ps=0.71 w=0.42 l=0.5
+X696 a_71358_22906# a_70064_31197# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=2.9 pd=20.58 as=2.9 ps=20.58 w=10 l=0.5
+X697 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X698 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X699 a_5830_63724# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X700 LC_DIE SENSE LC_DIE sky130_fd_pr__res_xhigh_po_2p85 l=23.34
+X701 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X702 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X703 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X704 a_22670_72736# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X705 a_7526_53796# a_6726_53708# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X706 a_6198_8220# a_20362_4597# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X707 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X708 a_83123_86817# a_83023_86071# LOCAL LOCAL sky130_fd_pr__pfet_01v8 ad=0.1218 pd=1.13 as=0.2436 ps=2.26 w=0.84 l=0.5
+X709 REF a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X710 a_28576_67187# a_28856_51289# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=77.485
+X711 a_6198_8220# a_12254_32780# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X712 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X713 a_82093_86071# a_82579_86817# a_82579_85761# MON_RET sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.0609 ps=0.71 w=0.42 l=0.5
+X714 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X715 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=11.2
+X716 LC_DIE a_48652_83783# sky130_fd_pr__cap_mim_m3_2 l=24.61 w=24.61
+X717 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=4
+X718 a_22670_71636# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X719 LOCAL OK a_80168_80598# LOCAL sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=0.5
+X720 a_7526_53796# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X721 a_22289_13010# a_12254_32780# a_6198_8220# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X722 ST_DIE a_55813_71724# a_56729_71724# ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.4872 pd=3.65 as=0.4872 ps=3.65 w=3.36 l=2
+X723 a_82637_86071# a_83123_86817# a_83123_85761# MON_RET sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.0609 ps=0.71 w=0.42 l=0.5
+X724 REF a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X725 a_55813_71724# a_55813_71724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.4872 pd=3.65 as=0.4872 ps=3.65 w=3.36 l=2
+X726 a_79339_71720# a_79412_61279# MON_RET sky130_fd_pr__res_xhigh_po_0p35 l=43.65
+X727 DUMP a_5428_2106# LC_DIE LC_DIE sky130_fd_pr__nfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X728 a_54213_69160# a_52342_67171# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.145 pd=1.29 as=0.145 ps=1.29 w=1 l=4
+X729 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X730 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=4
+X731 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X732 a_20362_4597# a_20362_4597# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X733 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X734 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=11.2
+X735 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X736 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=11.2
+X737 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X738 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X739 LC_DIE LC_DIE LC_DIE sky130_fd_pr__pnp_05v5_W0p68L0p68
+X740 a_7526_53796# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X741 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X742 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=4
+X743 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X744 LOCAL a_84269_86071# a_84211_86817# LOCAL sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.1218 ps=1.13 w=0.84 l=0.5
+X745 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X746 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X747 a_22670_71636# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X748 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X749 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X750 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X751 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X752 a_56729_71724# a_49511_59754# a_54213_69160# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.145 pd=1.29 as=0.145 ps=1.29 w=1 l=4
+X753 a_7526_53796# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X754 a_53431_58728# a_52311_53120# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=26.04
+X755 a_12254_32780# LC_DIE LC_DIE sky130_fd_pr__res_xhigh_po_5p73 l=75.415
+X756 LOCAL a_82637_86071# a_82579_86817# LOCAL sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.1218 ps=1.13 w=0.84 l=0.5
+X757 a_52871_59754# a_51751_52093# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=36.3
+X758 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X759 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=4
+X760 a_22289_13010# a_11755_29308# a_20362_4597# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X761 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X762 a_22670_71636# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X763 LOCAL a_78857_79141# a_78167_79212# LOCAL sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=0.5
+X764 a_28016_67187# a_27736_51289# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=77.485
+X765 a_83123_88059# a_81728_80598# MON_RET MON_RET sky130_fd_pr__nfet_01v8 ad=0.0609 pd=0.71 as=0.1218 ps=1.42 w=0.42 l=0.5
+X766 a_5830_63724# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X767 a_74879_63176# a_75599_63176# MON_RET MON_RET sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.0609 ps=0.71 w=0.42 l=0.5
+X768 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X769 a_5565_75379# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X770 a_22670_71636# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X771 LC_DIE LC_DIE LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0 ps=0 w=1 l=4
+X772 a_20362_4597# a_11755_29308# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X773 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=4
+X774 LOCAL a_83181_86071# a_83123_86817# LOCAL sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.1218 ps=1.13 w=0.84 l=0.5
+X775 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=11.2
+X776 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X777 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X778 a_6965_84509# a_6765_75379# LC_DIE sky130_fd_pr__res_xhigh_po_0p35 l=43.65
+X779 a_7526_53796# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X780 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=0.5
+X781 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X782 a_77555_85040# OK MON_RET MON_RET sky130_fd_pr__nfet_01v8 ad=0.0609 pd=0.71 as=0.1218 ps=1.42 w=0.42 l=0.15
+X783 a_5830_63724# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X784 a_5830_63724# a_6726_52688# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X785 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=4
+X786 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X787 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X788 a_77867_80682# MON_RET sky130_fd_pr__cap_mim_m3_1 l=25 w=25
+X789 a_22670_71636# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X790 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=0.5
+X791 LC_DIE a_5428_2106# DUMP LC_DIE sky130_fd_pr__nfet_g5v0d10v5 ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=0.5
+X792 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=4
+X793 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X794 LC_DIE LC_DIE LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=19.2
+X795 a_22289_13010# a_11755_29308# a_20362_4597# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=4
+X796 a_6198_8220# a_12254_32780# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X797 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X798 a_75599_63176# a_72798_59077# LOCAL LOCAL sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=0.5
+X799 ST_DIE a_53991_52093# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=36.3
+X800 HC_IN a_6198_8220# sky130_fd_pr__cap_mim_m3_1 l=28.26 w=28.26
+X801 a_48652_84527# a_66275_84527# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=86.115
+X802 ST_DIE a_50979_79922# FULL ST_DIE sky130_fd_pr__pfet_01v8 ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=0.5
+X803 a_86278_59883# a_86898_50753# MON_RET sky130_fd_pr__res_xhigh_po_0p35 l=43.65
+X804 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=0.5
+X805 a_7526_53796# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X806 a_6198_8220# a_12254_32780# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X807 a_84111_86071# a_84211_86817# a_84211_88059# MON_RET sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.0609 ps=0.71 w=0.42 l=0.5
+X808 a_22670_72736# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X809 LC_DIE LC_DIE LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.145 pd=1.29 as=0 ps=0 w=1 l=4
+X810 ST_DIE a_62573_63531# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=49.15
+X811 a_78857_79141# a_78857_79141# LOCAL LOCAL sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.1218 ps=1.13 w=0.84 l=0.5
+X812 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X813 a_5765_84509# a_5965_75379# LC_DIE sky130_fd_pr__res_xhigh_po_0p35 l=43.65
+X814 a_28016_67187# a_32216_51289# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=77.485
+X815 a_74105_57417# a_75337_48418# MON_RET sky130_fd_pr__res_xhigh_po_0p69 l=42.99
+X816 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=0.5
+X817 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X818 a_5830_63724# a_6726_52688# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X819 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X820 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X821 SENSE a_20362_4597# a_6198_8220# SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X822 LOCAL a_80168_80598# a_81728_80598# LOCAL sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=0.5
+X823 REF a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X824 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X825 LC_DIE LC_DIE a_35156_55530# sky130_fd_pr__pnp_05v5_W0p68L0p68
+X826 MON_RET NOK a_77255_85040# MON_RET sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.0609 ps=0.71 w=0.42 l=0.15
+X827 a_5565_75379# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X828 a_6198_8220# a_12254_32780# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=4
+X829 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X830 a_71358_22906# a_43105_2710# LC_DIE sky130_fd_pr__res_xhigh_po_2p85 l=28.31
+X831 a_82479_86071# a_82579_86817# a_82579_88059# MON_RET sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.0609 ps=0.71 w=0.42 l=0.5
+X832 a_77867_80682# NOK MON_RET MON_RET sky130_fd_pr__nfet_01v8 ad=0.58 pd=4.58 as=0.58 ps=4.58 w=2 l=0.5
+X833 a_22670_71636# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X834 a_7526_53796# a_6726_53708# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X835 REF a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X836 a_5830_63724# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X837 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X838 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=4
+X839 a_48652_84527# a_66275_86015# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=86.115
+X840 a_18954_48251# a_36578_48531# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=86.115
+X841 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=0.5
+X842 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X843 a_22670_71636# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X844 LC_DIE LC_DIE FULL LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X845 a_82666_80601# a_84126_80504# LOCAL LOCAL sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=0.5
+X846 a_23956_67187# a_19756_56463# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=51.615
+X847 a_6198_8220# a_12254_32780# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X848 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X849 LC_DIE a_34876_58507# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=41.395
+X850 a_81272_70409# a_81892_61279# MON_RET sky130_fd_pr__res_xhigh_po_0p35 l=43.65
+X851 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X852 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X853 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=4
+X854 a_6198_8220# a_20362_4597# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=2
+X855 a_83023_86071# a_83123_86817# a_83123_88059# MON_RET sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.0609 ps=0.71 w=0.42 l=0.5
+X856 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=11.2
+X857 a_22670_71636# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X858 LC_DIE LC_DIE LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0 ps=0 w=1 l=4
+X859 LC_DIE LC_DIE a_35156_55530# sky130_fd_pr__pnp_05v5_W0p68L0p68
+X860 a_4965_84509# a_4765_75379# LC_DIE sky130_fd_pr__res_xhigh_po_0p35 l=43.65
+X861 SENSE a_20362_4597# a_20362_4597# SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=2
+X862 a_5830_63724# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X863 a_6726_53708# a_31656_51289# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=77.485
+X864 MON_RET a_76569_48419# MON_RET sky130_fd_pr__res_xhigh_po_0p69 l=42.99
+X865 a_86278_59883# a_85658_50753# MON_RET sky130_fd_pr__res_xhigh_po_0p35 l=43.65
+X866 a_5830_63724# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X867 LC_DIE a_52342_67171# a_52342_67171# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.145 pd=1.29 as=0.145 ps=1.29 w=1 l=4
+X868 LC_DIE a_5428_2106# DUMP LC_DIE sky130_fd_pr__nfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X869 a_22670_71636# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X870 a_7526_53796# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X871 LC_DIE LC_DIE LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0 ps=0 w=1 l=4
+X872 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X873 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X874 a_76867_85040# FULL LOCAL LOCAL sky130_fd_pr__pfet_01v8_hvt ad=0.0609 pd=0.71 as=0.1218 ps=1.42 w=0.42 l=0.15
+X875 a_83752_70409# a_83132_61279# MON_RET sky130_fd_pr__res_xhigh_po_0p35 l=43.65
+X876 a_56729_71724# LC_DIE sky130_fd_pr__cap_mim_m3_1 l=5 w=5
+X877 ST_DIE a_56729_71724# a_51609_78388# ST_DIE sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=0.5
+X878 a_52342_64371# a_62573_64651# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=49.15
+X879 MON_RET a_72798_60077# a_72798_59077# MON_RET sky130_fd_pr__nfet_01v8 ad=0.1827 pd=1.55 as=0.3654 ps=3.1 w=1.26 l=6
+X880 a_72798_59077# REF a_74056_59077# LOCAL sky130_fd_pr__pfet_01v8_lvt ad=0.7308 pd=5.62 as=0.3654 ps=2.81 w=2.52 l=6
+X881 a_22670_71636# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X882 a_7526_53796# a_6726_53708# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X883 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X884 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X885 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=0.5
+X886 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X887 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X888 a_7526_53796# a_7165_75379# LC_DIE LC_DIE sky130_fd_pr__nfet_01v8_lvt ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=2
+X889 a_28576_67187# a_31096_51289# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=77.485
+X890 DUMP a_5428_2106# LC_DIE LC_DIE sky130_fd_pr__nfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X891 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=4
+X892 a_48652_83783# LC_DIE sky130_fd_pr__cap_mim_m3_1 l=24.61 w=24.61
+X893 a_22670_71636# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X894 a_22670_71636# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X895 a_81272_70409# a_80652_61279# MON_RET sky130_fd_pr__res_xhigh_po_0p35 l=43.65
+X896 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X897 a_82035_86817# a_82093_86071# a_82035_86159# MON_RET sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.0609 ps=0.71 w=0.42 l=0.5
+X898 a_22670_71636# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X899 a_7526_53796# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X900 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=11.2
+X901 a_84992_70409# a_85612_61279# MON_RET sky130_fd_pr__res_xhigh_po_0p35 l=43.65
+X902 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X903 a_28576_67187# a_28296_51289# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=77.485
+X904 a_18954_49371# a_36578_49651# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=86.115
+X905 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=0.5
+X906 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X907 REF a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X908 ST_DIE a_55813_71724# a_55813_71724# ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.4872 pd=3.65 as=0.4872 ps=3.65 w=3.36 l=2
+X909 a_6198_8220# a_12254_32780# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X910 ST_DIE a_48652_83783# a_50979_79922# ST_DIE sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=0.5
+X911 a_22276_67187# LC_DIE LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=51.615
+X912 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X913 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X914 LC_DIE LC_DIE LC_DIE sky130_fd_pr__pnp_05v5_W0p68L0p68
+X915 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X916 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X917 a_6198_8220# a_12254_32780# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X918 a_22670_71636# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X919 LC_DIE LC_DIE LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=41.395
+X920 a_82512_70409# a_83132_61279# MON_RET sky130_fd_pr__res_xhigh_po_0p35 l=43.65
+X921 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X922 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X923 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X924 a_20362_4597# a_20362_4597# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=2
+X925 a_6198_8220# a_12254_32780# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X926 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=11.2
+X927 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X928 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X929 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X930 a_7526_53796# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X931 a_22670_72736# a_34876_51289# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=19.2
+X932 a_22670_71636# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X933 LC_DIE LC_DIE LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0 ps=0 w=1 l=4
+X934 LC_DIE a_5428_2106# DUMP LC_DIE sky130_fd_pr__nfet_g5v0d10v5 ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=0.5
+X935 ACT_OK NOK a_79339_71720# LOCAL sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=0.5
+X936 a_5830_63724# a_6726_52688# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X937 a_82479_86071# a_81728_80598# LOCAL LOCAL sky130_fd_pr__pfet_01v8 ad=0.1218 pd=1.13 as=0.2436 ps=2.26 w=0.84 l=0.5
+X938 a_52342_65491# a_62573_65771# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=49.15
+X939 a_22289_13010# a_11755_29308# a_20362_4597# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X940 a_20362_4597# a_11755_29308# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X941 a_7526_53796# a_6726_53708# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X942 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X943 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X944 a_20362_4597# a_11755_29308# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=4
+X945 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X946 ST_DIE a_55813_71724# a_56729_71724# ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.4872 pd=3.65 as=0.4872 ps=3.65 w=3.36 l=2
+X947 LC_DIE LC_DIE LC_DIE sky130_fd_pr__pnp_05v5_W0p68L0p68
+X948 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X949 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=11.2
+X950 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X951 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X952 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X953 ST_DIE a_66275_86015# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=86.115
+X954 LC_DIE a_50979_79922# FULL LC_DIE sky130_fd_pr__nfet_01v8 ad=0.58 pd=4.58 as=0.58 ps=4.58 w=2 l=0.5
+X955 a_80329_81197# OK MON_RET MON_RET sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.5
+X956 LC_DIE LC_DIE LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=51.615
+X957 a_78417_57417# MON_RET LOCAL LOCAL sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=0.5
+X958 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X959 a_7526_53796# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X960 a_7526_53796# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X961 LC_DIE LC_DIE LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0 ps=0 w=1 l=4
+X962 a_22289_13010# a_11755_29308# a_20362_4597# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=4
+X963 a_22670_71636# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X964 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X965 SENSE a_20362_4597# a_20362_4597# SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X966 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X967 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X968 LC_DIE LC_DIE LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0 ps=0 w=1 l=4
+X969 LC_DIE LC_DIE LC_DIE sky130_fd_pr__pnp_05v5_W0p68L0p68
+X970 a_5830_63724# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X971 LC_DIE LC_DIE LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=77.485
+X972 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X973 a_72798_59077# REF a_74056_59077# LOCAL sky130_fd_pr__pfet_01v8_lvt ad=0.7308 pd=5.62 as=0.3654 ps=2.81 w=2.52 l=6
+X974 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X975 a_5830_63724# a_6726_52688# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X976 a_83667_86159# a_83567_86071# MON_RET MON_RET sky130_fd_pr__nfet_01v8 ad=0.0609 pd=0.71 as=0.1218 ps=1.42 w=0.42 l=0.5
+X977 a_6198_8220# a_12254_32780# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=4
+X978 a_82637_86071# a_83023_84922# LOCAL LOCAL sky130_fd_pr__pfet_01v8 ad=0.1218 pd=1.13 as=0.2436 ps=2.26 w=0.84 l=0.5
+X979 a_7526_53796# a_6726_53708# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X980 a_82035_86159# a_81935_86071# MON_RET MON_RET sky130_fd_pr__nfet_01v8 ad=0.0609 pd=0.71 as=0.1218 ps=1.42 w=0.42 l=0.5
+X981 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X982 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X983 LC_DIE LC_DIE LC_DIE sky130_fd_pr__pnp_05v5_W0p68L0p68
+X984 a_6198_8220# a_12254_32780# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X985 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X986 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X987 LOCAL a_74060_80606# a_84269_86071# LOCAL sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=0.5
+X988 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=4
+X989 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=0.5
+X990 ST_DIE LC_DIE a_51167_82225# ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=8
+X991 a_52342_66611# a_62573_66891# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=49.15
+X992 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X993 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X994 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X995 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X996 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X997 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X998 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X999 LOCAL a_74879_63176# NOK LOCAL sky130_fd_pr__pfet_01v8_hvt ad=0.1218 pd=1.42 as=0.0609 ps=0.71 w=0.42 l=0.15
+X1000 REF a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X1001 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1002 a_6198_8220# a_12254_32780# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1003 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=11.2
+X1004 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1005 a_22670_72736# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X1006 MON_RET a_72798_60077# a_72798_60077# MON_RET sky130_fd_pr__nfet_01v8 ad=0.1827 pd=1.55 as=0.3654 ps=3.1 w=1.26 l=6
+X1007 a_22289_13010# a_11755_29308# a_20362_4597# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1008 LC_DIE LC_DIE LC_DIE sky130_fd_pr__pnp_05v5_W0p68L0p68
+X1009 LOCAL a_84211_86817# a_83725_86071# LOCAL sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.1218 ps=1.13 w=0.84 l=0.5
+X1010 a_22670_71636# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X1011 REF a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X1012 a_72856_59980# a_73489_48419# MON_RET sky130_fd_pr__res_xhigh_po_0p69 l=42.99
+X1013 LC_DIE LC_DIE LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0 ps=0 w=1 l=4
+X1014 a_52440_27597# a_6198_8220# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=86.115
+X1015 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1016 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1017 a_6198_8220# a_20362_4597# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X1018 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1019 LOCAL a_82579_86817# a_82093_86071# LOCAL sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.1218 ps=1.13 w=0.84 l=0.5
+X1020 a_22670_72736# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X1021 a_22670_71636# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X1022 a_5830_63724# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X1023 a_20362_4597# a_11755_29308# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1024 a_54213_69160# a_52342_67171# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.145 pd=1.29 as=0.145 ps=1.29 w=1 l=4
+X1025 LC_DIE LC_DIE LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0 ps=0 w=1 l=4
+X1026 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X1027 LC_DIE LC_DIE LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0 ps=0 w=1 l=4
+X1028 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1029 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=4
+X1030 a_83798_59883# a_83178_50753# MON_RET sky130_fd_pr__res_xhigh_po_0p35 l=43.65
+X1031 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1032 LC_DIE a_48652_83783# sky130_fd_pr__cap_mim_m3_2 l=24.61 w=24.61
+X1033 a_6198_8220# a_20362_4597# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X1034 a_5830_63724# a_6726_52688# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X1035 a_12254_32780# LC_DIE LC_DIE sky130_fd_pr__res_xhigh_po_5p73 l=75.415
+X1036 LOCAL a_73280_80606# a_74060_80606# LOCAL sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=0.5
+X1037 REF a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X1038 a_71358_22906# a_70064_31197# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=2.9 pd=20.58 as=2.9 ps=20.58 w=10 l=0.5
+X1039 a_22670_71636# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X1040 a_52440_29037# a_70064_28317# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=86.115
+X1041 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1042 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=0.5
+X1043 a_6565_84509# a_6765_75379# LC_DIE sky130_fd_pr__res_xhigh_po_0p35 l=43.65
+X1044 LOCAL a_83123_86817# a_82637_86071# LOCAL sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.1218 ps=1.13 w=0.84 l=0.5
+X1045 a_22670_71636# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X1046 MON_RET a_80168_80598# a_81728_80598# MON_RET sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.5
+X1047 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1048 a_84111_86071# a_81728_80598# LOCAL LOCAL sky130_fd_pr__pfet_01v8 ad=0.1218 pd=1.13 as=0.2436 ps=2.26 w=0.84 l=0.5
+X1049 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1050 a_56729_71724# a_55813_71724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.4872 pd=3.65 as=0.4872 ps=3.65 w=3.36 l=2
+X1051 LC_DIE LC_DIE LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0 ps=0 w=1 l=4
+X1052 a_50631_59754# a_49511_52093# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=36.3
+X1053 a_6668_52776# a_8214_48067# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X1054 a_75953_57417# a_75337_48418# MON_RET sky130_fd_pr__res_xhigh_po_0p69 l=42.99
+X1055 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=0.5
+X1056 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1057 a_22670_71636# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X1058 a_82666_81215# a_81728_80598# MON_RET MON_RET sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.5
+X1059 a_5830_63724# a_6726_52688# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X1060 a_85038_59883# a_85658_50753# MON_RET sky130_fd_pr__res_xhigh_po_0p35 l=43.65
+X1061 a_6198_8220# a_12254_32780# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1062 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=4
+X1063 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1064 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1065 a_20362_4597# a_20362_4597# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X1066 REF a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X1067 a_7526_53796# a_6726_53708# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X1068 a_5830_63724# a_6726_52688# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X1069 a_25076_67187# a_20316_56463# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=51.615
+X1070 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1071 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1072 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X1073 a_35156_55530# a_34876_51289# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=19.2
+X1074 a_7526_53796# ST_DIE sky130_fd_pr__cap_mim_m3_1 l=25 w=25
+X1075 LC_DIE LC_DIE LC_DIE sky130_fd_pr__pnp_05v5_W0p68L0p68
+X1076 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1077 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1078 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1079 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=0.5
+X1080 a_5765_84509# ST_DIE LC_DIE sky130_fd_pr__res_xhigh_po_0p35 l=43.65
+X1081 a_5830_63724# a_6726_52688# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X1082 a_7526_53796# a_6726_53708# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X1083 LC_DIE a_5428_2106# DUMP LC_DIE sky130_fd_pr__nfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1084 SENSE a_20362_4597# a_6198_8220# SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X1085 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=4
+X1086 LC_DIE LC_DIE LC_DIE sky130_fd_pr__pnp_05v5_W0p68L0p68
+X1087 a_22670_72736# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X1088 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=11.2
+X1089 a_82558_59883# a_83178_50753# MON_RET sky130_fd_pr__res_xhigh_po_0p35 l=43.65
+X1090 SENSE a_20362_4597# a_20362_4597# SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X1091 SENSE a_70064_31197# a_71358_22906# SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=2.9 pd=20.58 as=2.9 ps=20.58 w=10 l=0.5
+X1092 a_22289_13010# a_12254_32780# a_6198_8220# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1093 a_10807_2765# a_15493_3361# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=21.425
+X1094 REF a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X1095 a_22276_67187# a_21436_56463# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=51.615
+X1096 LC_DIE LC_DIE LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=77.485
+X1097 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1098 MON_RET a_79339_71720# BEPAD MON_RET sky130_fd_pr__nfet_01v8 ad=0.58 pd=4.58 as=0.58 ps=4.58 w=2 l=0.5
+X1099 LC_DIE LC_DIE LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0 ps=0 w=1 l=4
+X1100 LC_DIE LC_DIE LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0 ps=0 w=1 l=4
+X1101 MON_RET a_86898_50753# MON_RET sky130_fd_pr__res_xhigh_po_0p35 l=43.65
+X1102 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=0.5
+X1103 a_20362_4597# a_11755_29308# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=4
+X1104 a_22670_72736# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X1105 LC_DIE LC_DIE LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0 ps=0 w=1 l=4
+X1106 LC_DIE LC_DIE LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=41.395
+X1107 LC_DIE LC_DIE LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0 ps=0 w=1 l=4
+X1108 a_52342_66611# a_62573_66331# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=49.15
+X1109 a_80032_70409# a_80652_61279# MON_RET sky130_fd_pr__res_xhigh_po_0p35 l=43.65
+X1110 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1111 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1112 LC_DIE LC_DIE LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0 ps=0 w=1 l=4
+X1113 LOCAL a_83667_86817# a_83567_86071# LOCAL sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.1218 ps=1.13 w=0.84 l=0.5
+X1114 a_11755_29308# LC_DIE LC_DIE sky130_fd_pr__res_xhigh_po_5p73 l=68.04
+X1115 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1116 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=4
+X1117 ACT_OK a_81549_84922# MON_RET MON_RET sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.5
+X1118 a_22670_72736# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X1119 a_85038_59883# a_84418_50753# MON_RET sky130_fd_pr__res_xhigh_po_0p35 l=43.65
+X1120 SENSE a_20362_4597# a_20362_4597# SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X1121 LC_DIE LC_DIE a_35156_55530# sky130_fd_pr__pnp_05v5_W0p68L0p68
+X1122 a_4565_84509# a_4765_75379# LC_DIE sky130_fd_pr__res_xhigh_po_0p35 l=43.65
+X1123 a_74979_63264# a_74879_63176# MON_RET MON_RET sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.5
+X1124 a_22670_71636# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X1125 SENSE a_20362_4597# a_6198_8220# SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X1126 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1127 a_5830_63724# a_6726_52688# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X1128 LC_DIE LC_DIE LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0 ps=0 w=1 l=4
+X1129 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=0.5
+X1130 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1131 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=4
+X1132 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1133 a_84269_86071# a_75791_80572# a_86646_81215# MON_RET sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.5
+X1134 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1135 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=4
+X1136 a_21716_67187# a_20876_56463# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=51.615
+X1137 a_82512_70409# a_81892_61279# MON_RET sky130_fd_pr__res_xhigh_po_0p35 l=43.65
+X1138 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1139 a_81549_84922# a_82035_86817# a_82035_85761# MON_RET sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.0609 ps=0.71 w=0.42 l=0.5
+X1140 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1141 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1142 LC_DIE LC_DIE LC_DIE sky130_fd_pr__pnp_05v5_W0p68L0p68
+X1143 MON_RET a_82666_80601# a_83023_84922# MON_RET sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.5
+X1144 LC_DIE a_52342_67171# a_54213_69160# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.145 pd=1.29 as=0.145 ps=1.29 w=1 l=4
+X1145 LC_DIE SENSE LC_DIE sky130_fd_pr__res_xhigh_po_2p85 l=23.34
+X1146 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X1147 BEPAD a_79339_71720# MON_RET MON_RET sky130_fd_pr__nfet_01v8 ad=0.58 pd=4.58 as=0.58 ps=4.58 w=2 l=0.5
+X1148 LC_DIE a_5428_2106# DUMP LC_DIE sky130_fd_pr__nfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1149 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1150 REF a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X1151 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=11.2
+X1152 a_80032_70409# a_79412_61279# MON_RET sky130_fd_pr__res_xhigh_po_0p35 l=43.65
+X1153 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1154 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=4
+X1155 a_22670_72736# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X1156 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1157 REF a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X1158 REF a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X1159 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1160 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1161 MON_RET NOK a_79339_71720# MON_RET sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.5
+X1162 a_6198_8220# a_12254_32780# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1163 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1164 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=4
+X1165 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1166 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X1167 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X1168 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=4
+X1169 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1170 LC_DIE LC_DIE a_35156_55530# sky130_fd_pr__pnp_05v5_W0p68L0p68
+X1171 LC_DIE a_50979_79922# FULL LC_DIE sky130_fd_pr__nfet_01v8 ad=0.58 pd=4.58 as=0.58 ps=4.58 w=2 l=0.5
+X1172 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=11.2
+X1173 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1174 a_28016_67187# a_29416_51289# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=77.485
+X1175 SENSE a_20362_4597# a_20362_4597# SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X1176 a_22289_13010# a_12254_32780# a_6198_8220# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=4
+X1177 LOCAL a_82093_86071# a_82035_86817# LOCAL sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.1218 ps=1.13 w=0.84 l=0.5
+X1178 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=11.2
+X1179 LC_DIE HC_IN a_8552_26798# LC_DIE sky130_fd_pr__nfet_g5v0d10v5 ad=2.9 pd=20.58 as=2.9 ps=20.58 w=10 l=0.5
+X1180 DUMP a_5428_2106# LC_DIE LC_DIE sky130_fd_pr__nfet_g5v0d10v5 ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=0.5
+X1181 LOCAL a_78857_79141# a_78167_79212# LOCAL sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=0.5
+X1182 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1183 DUMP a_5428_2106# LC_DIE LC_DIE sky130_fd_pr__nfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1184 a_22289_13010# a_12254_32780# a_6198_8220# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=4
+X1185 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X1186 a_6198_8220# a_20362_4597# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=2
+X1187 a_77255_85040# a_76867_85040# OK MON_RET sky130_fd_pr__nfet_01v8 ad=0.0609 pd=0.71 as=0.1218 ps=1.42 w=0.42 l=0.15
+X1188 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X1189 a_20362_4597# a_11755_29308# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1190 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1191 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=4
+X1192 a_7526_53796# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X1193 a_5830_63724# a_6726_52688# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X1194 a_6198_8220# a_20362_4597# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X1195 a_5830_63724# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X1196 a_20036_67187# a_20316_56463# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=51.615
+X1197 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=0.5
+X1198 a_6668_52776# a_8214_48067# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X1199 a_48652_83783# LC_DIE sky130_fd_pr__cap_mim_m3_1 l=24.61 w=24.61
+X1200 a_71866_82091# MON_RET sky130_fd_pr__cap_mim_m3_1 l=5 w=5
+X1201 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X1202 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1203 a_7526_53796# a_6726_53708# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X1204 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1205 a_20362_4597# a_11755_29308# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=4
+X1206 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1207 a_8214_48067# a_8214_48067# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X1208 a_22289_13010# a_11755_29308# a_20362_4597# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1209 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=4
+X1210 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1211 a_83667_85761# a_82479_84922# MON_RET MON_RET sky130_fd_pr__nfet_01v8 ad=0.0609 pd=0.71 as=0.1218 ps=1.42 w=0.42 l=0.5
+X1212 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X1213 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1214 a_74953_80669# a_75791_80572# a_75111_81263# MON_RET sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.5
+X1215 a_22670_71636# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X1216 LC_DIE a_11755_29308# LC_DIE sky130_fd_pr__res_xhigh_po_5p73 l=68.04
+X1217 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1218 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1219 a_20362_4597# a_20362_4597# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X1220 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=4
+X1221 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1222 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X1223 a_5830_63724# a_6726_52688# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X1224 a_20362_4597# a_11755_29308# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1225 MON_RET a_74879_63176# a_76955_85040# MON_RET sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.0609 ps=0.71 w=0.42 l=0.15
+X1226 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1227 a_82035_85761# a_81728_80598# MON_RET MON_RET sky130_fd_pr__nfet_01v8 ad=0.0609 pd=0.71 as=0.1218 ps=1.42 w=0.42 l=0.5
+X1228 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1229 REF a_34876_58507# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=41.395
+X1230 a_74056_59077# a_72856_59980# a_72798_60077# LOCAL sky130_fd_pr__pfet_01v8_lvt ad=0.3654 pd=2.81 as=0.7308 ps=5.62 w=2.52 l=6
+X1231 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1232 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=11.2
+X1233 a_75599_63176# a_72798_59077# MON_RET MON_RET sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.5
+X1234 a_22670_72736# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X1235 a_5830_63724# a_6726_52688# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X1236 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1237 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1238 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X1239 a_5830_63724# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X1240 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=11.2
+X1241 a_6668_52776# a_8214_48067# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X1242 a_53950_50936# LC_DIE LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=3.5
+X1243 SENSE a_20362_4597# a_20362_4597# SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X1244 a_81935_86071# a_82035_86817# a_82035_88059# MON_RET sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.0609 ps=0.71 w=0.42 l=0.5
+X1245 a_22289_13010# a_12254_32780# a_6198_8220# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1246 DUMP a_5428_2106# LC_DIE LC_DIE sky130_fd_pr__nfet_g5v0d10v5 ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=0.5
+X1247 a_7526_53796# a_6726_53708# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X1248 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1249 LC_DIE LC_DIE a_35156_55530# sky130_fd_pr__pnp_05v5_W0p68L0p68
+X1250 a_72798_59077# a_72798_60077# MON_RET MON_RET sky130_fd_pr__nfet_01v8 ad=0.3654 pd=3.1 as=0.1827 ps=1.55 w=1.26 l=6
+X1251 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=0.5
+X1252 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1253 a_6198_8220# a_12254_32780# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1254 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1255 REF a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X1256 a_7526_53796# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X1257 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1258 a_83667_86817# a_83567_86071# LOCAL LOCAL sky130_fd_pr__pfet_01v8 ad=0.1218 pd=1.13 as=0.2436 ps=2.26 w=0.84 l=0.5
+X1259 a_5830_63724# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X1260 a_25076_67187# a_6726_52688# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=51.615
+X1261 a_8552_26798# HC_IN sky130_fd_pr__cap_mim_m3_2 l=17.79 w=17.44
+X1262 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=4
+X1263 a_20362_4597# a_20362_4597# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=2
+X1264 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1265 SENSE a_43105_2710# LC_DIE sky130_fd_pr__res_xhigh_po_2p85 l=28.31
+X1266 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1267 a_84126_80504# CLK_IN MON_RET MON_RET sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.5
+X1268 LC_DIE LC_DIE LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=49.15
+X1269 a_22670_72736# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X1270 a_78167_79212# NOK a_77867_80682# LOCAL sky130_fd_pr__pfet_01v8 ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=0.5
+X1271 a_78857_79141# a_80698_50753# MON_RET sky130_fd_pr__res_xhigh_po_0p35 l=43.65
+X1272 a_82035_86817# a_81935_86071# LOCAL LOCAL sky130_fd_pr__pfet_01v8 ad=0.1218 pd=1.13 as=0.2436 ps=2.26 w=0.84 l=0.5
+X1273 a_22670_72736# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X1274 a_28576_67187# a_32776_51289# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=77.485
+X1275 SENSE a_20362_4597# a_6198_8220# SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=2
+X1276 a_20362_4597# a_11755_29308# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1277 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1278 a_7526_53796# a_6726_53708# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X1279 LC_DIE LC_DIE LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=77.485
+X1280 LC_DIE LC_DIE a_35156_55530# sky130_fd_pr__pnp_05v5_W0p68L0p68
+X1281 a_5565_75379# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X1282 REF a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X1283 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=11.2
+X1284 LC_DIE a_12254_32780# LC_DIE sky130_fd_pr__res_xhigh_po_5p73 l=75.415
+X1285 a_22289_13010# a_11755_29308# a_20362_4597# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1286 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1287 SENSE a_20362_4597# a_6198_8220# SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X1288 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X1289 a_54213_69160# REF a_55813_71724# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.145 pd=1.29 as=0.29 ps=2.58 w=1 l=4
+X1290 a_5830_63724# a_6726_52688# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X1291 a_18954_48251# a_36578_47971# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=86.115
+X1292 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1293 a_6198_8220# a_20362_4597# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X1294 a_20362_4597# a_11755_29308# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1295 a_54213_69160# a_52342_67171# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.145 pd=1.29 as=0.145 ps=1.29 w=1 l=4
+X1296 a_24516_67187# a_20316_56463# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=51.615
+X1297 a_78417_57417# a_77185_48418# MON_RET sky130_fd_pr__res_xhigh_po_0p69 l=42.99
+X1298 a_82558_59883# a_81938_50753# MON_RET sky130_fd_pr__res_xhigh_po_0p35 l=43.65
+X1299 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1300 LC_DIE LC_DIE LC_DIE sky130_fd_pr__pnp_05v5_W0p68L0p68
+X1301 a_5830_63724# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X1302 a_22670_71636# a_29976_51289# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=77.485
+X1303 LC_DIE LC_DIE a_35156_55530# sky130_fd_pr__pnp_05v5_W0p68L0p68
+X1304 a_22670_72736# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X1305 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.9744 pd=7.3 as=0 ps=0 w=3.36 l=2
+X1306 LC_DIE LC_DIE LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=51.615
+X1307 LC_DIE a_5428_2106# DUMP LC_DIE sky130_fd_pr__nfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1308 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=4
+X1309 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=4
+X1310 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X1311 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=0.5
+X1312 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1313 a_49511_59754# a_49511_52093# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=36.3
+X1314 a_54213_69160# a_52342_67171# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.145 pd=1.29 as=0.145 ps=1.29 w=1 l=4
+X1315 SENSE a_20362_4597# a_20362_4597# SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=2
+X1316 a_6565_84509# a_6365_75379# LC_DIE sky130_fd_pr__res_xhigh_po_0p35 l=43.65
+X1317 HC_IN a_8552_26798# sky130_fd_pr__cap_mim_m3_1 l=17.63 w=17.63
+X1318 SENSE a_20362_4597# a_20362_4597# SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X1319 a_10807_2765# a_15493_2169# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=21.425
+X1320 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1321 a_83667_88059# a_81728_80598# MON_RET MON_RET sky130_fd_pr__nfet_01v8 ad=0.0609 pd=0.71 as=0.1218 ps=1.42 w=0.42 l=0.5
+X1322 a_22670_71636# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X1323 a_20596_67187# a_20876_56463# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=51.615
+X1324 a_83798_59883# a_84418_50753# MON_RET sky130_fd_pr__res_xhigh_po_0p35 l=43.65
+X1325 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=4
+X1326 a_6198_8220# a_12254_32780# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=4
+X1327 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1328 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1329 a_6198_8220# a_20362_4597# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X1330 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X1331 a_52342_64371# a_62573_64091# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=49.15
+X1332 a_22289_13010# a_12254_32780# a_6198_8220# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=4
+X1333 DUMP a_5428_2106# LC_DIE LC_DIE sky130_fd_pr__nfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1334 a_20362_4597# a_20362_4597# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X1335 a_7526_53796# a_6726_53708# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X1336 LC_DIE LC_DIE a_35156_55530# sky130_fd_pr__pnp_05v5_W0p68L0p68
+X1337 a_82035_88059# a_81728_80598# MON_RET MON_RET sky130_fd_pr__nfet_01v8 ad=0.0609 pd=0.71 as=0.1218 ps=1.42 w=0.42 l=0.5
+X1338 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X1339 a_22670_71636# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X1340 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1341 a_22670_72736# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X1342 a_7526_53796# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X1343 a_5830_63724# a_6726_52688# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X1344 a_51709_79255# a_51609_78388# a_50979_79922# LC_DIE sky130_fd_pr__nfet_01v8 ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=0.5
+X1345 a_22670_72736# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X1346 a_5830_63724# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X1347 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=11.2
+X1348 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=4
+X1349 LC_DIE LC_DIE LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=51.615
+X1350 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1351 FULL LC_DIE sky130_fd_pr__cap_mim_m3_1 l=5 w=5
+X1352 a_5365_84509# a_5565_75379# LC_DIE sky130_fd_pr__res_xhigh_po_0p35 l=43.65
+X1353 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X1354 a_52871_59754# a_53991_52093# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=36.3
+X1355 a_53431_58728# a_53950_50936# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=26.04
+X1356 a_72798_59077# a_72798_60077# MON_RET MON_RET sky130_fd_pr__nfet_01v8 ad=0.3654 pd=3.1 as=0.1827 ps=1.55 w=1.26 l=6
+X1357 a_18954_49371# a_36578_49091# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=86.115
+X1358 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=0.5
+X1359 a_53950_50936# a_50979_79922# LC_DIE LC_DIE sky130_fd_pr__nfet_01v8 ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=0.5
+X1360 LOCAL a_73280_80606# a_82666_80601# LOCAL sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=0.5
+X1361 a_6726_52688# a_28856_51289# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=77.485
+X1362 a_20362_4597# a_20362_4597# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X1363 a_22289_13010# a_11755_29308# a_20362_4597# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1364 a_6198_8220# a_20362_4597# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X1365 REF a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X1366 a_22836_67187# LC_DIE LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=51.615
+X1367 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1368 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1369 a_74056_59077# REF a_72798_59077# LOCAL sky130_fd_pr__pfet_01v8_lvt ad=0.3654 pd=2.81 as=0.7308 ps=5.62 w=2.52 l=6
+X1370 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=4
+X1371 NOK OK LOCAL LOCAL sky130_fd_pr__pfet_01v8_hvt ad=0.0609 pd=0.71 as=0.1218 ps=1.42 w=0.42 l=0.15
+X1372 a_75541_64062# a_51167_82225# a_74879_63176# LOCAL sky130_fd_pr__pfet_01v8 ad=0.1218 pd=1.13 as=0.2436 ps=2.26 w=0.84 l=0.5
+X1373 SENSE a_6198_8220# PD_DIE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1374 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1375 a_82579_86159# a_82479_86071# MON_RET MON_RET sky130_fd_pr__nfet_01v8 ad=0.0609 pd=0.71 as=0.1218 ps=1.42 w=0.42 l=0.5
+X1376 REF a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X1377 a_4565_84509# a_4365_75379# LC_DIE sky130_fd_pr__res_xhigh_po_0p35 l=43.65
+X1378 a_5830_63724# a_6726_52688# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X1379 a_20036_67187# a_6726_52688# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=51.615
+X1380 a_52342_67171# a_52342_67171# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.145 pd=1.29 as=0.145 ps=1.29 w=1 l=4
+X1381 a_5830_63724# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X1382 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1383 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1384 a_22670_72736# a_35436_51289# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=19.2
+X1385 a_52342_65491# a_62573_65211# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=49.15
+X1386 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X1387 DUMP a_5428_2106# LC_DIE LC_DIE sky130_fd_pr__nfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1388 LC_DIE a_43105_2710# a_22289_13010# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1389 LC_DIE LC_DIE LC_DIE sky130_fd_pr__pnp_05v5_W0p68L0p68
+X1390 a_22670_71636# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X1391 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1392 SENSE a_20362_4597# a_6198_8220# SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=2
+X1393 LOCAL NOK OK LOCAL sky130_fd_pr__pfet_01v8_hvt ad=0.1218 pd=1.42 as=0.0609 ps=0.71 w=0.42 l=0.15
+X1394 LC_DIE LC_DIE LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=77.485
+X1395 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1396 a_22670_71636# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X1397 a_7526_53796# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X1398 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1399 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1400 a_43105_2710# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1401 a_22670_71636# a_7526_53796# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=8
+X1402 a_5830_63724# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X1403 PD_DIE a_6198_8220# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=0.5
+X1404 a_22289_13010# a_43105_2710# LC_DIE LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1405 LC_DIE a_43105_2710# a_43105_2710# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=4
+X1406 a_20362_4597# a_20362_4597# SENSE SENSE sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=2
+X1407 LC_DIE LC_DIE a_35156_55530# sky130_fd_pr__pnp_05v5_W0p68L0p68
+X1408 a_5830_63724# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X1409 LOCAL a_84269_86071# a_82479_84922# LOCAL sky130_fd_pr__pfet_01v8 ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=0.5
+X1410 a_7526_53796# a_5830_63724# ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=11.2
+X1411 ST_DIE ST_DIE ST_DIE ST_DIE sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=0 ps=0 w=4 l=8
+X1412 a_5830_63724# a_6726_52688# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X1413 LC_DIE a_30256_51289# LC_DIE sky130_fd_pr__res_xhigh_po_0p69 l=77.485
+X1414 a_7526_53796# a_6726_53708# a_6668_52776# LC_DIE sky130_fd_pr__nfet_05v0_nvt ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+.ends
