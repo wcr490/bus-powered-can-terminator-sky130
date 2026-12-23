@@ -1,8 +1,8 @@
 # Bus-Powered CAN Terminator (SKY130 130-nm CMOS)
 
-Design and simulation-data release accompanying the manuscript:
+Design and simulation-data release for the manuscript:
 
-> Chenrui Wu, *"A Bus-Powered CAN Terminator Exploiting Resistance Tolerance for Constant-Resistance Energy Harvesting and In-Frame Line Testing,"* submitted to *Microelectronics Journal* (Elsevier), 2026.
+> Chenrui Wu, *"A Bus-Powered CAN Terminator Exploiting Resistance Tolerance for Constant-Resistance Energy Harvesting and In-Frame Line Testing,"* accompanying manuscript, 2026.
 
 A standalone, bus-powered 130-nm CMOS Controller Area Network (CAN) terminator that exploits the ISO 11898-2 100–130 Ω resistance tolerance (a 2.31-mS conductance window) for constant-resistance energy harvesting and a 464-ns in-frame weak-line load test without an external power supply, clock, or inductor. All reported results are from simulation.
 
@@ -12,8 +12,8 @@ A standalone, bus-powered 130-nm CMOS Controller Area Network (CAN) terminator t
 
 | Metric | Value | Condition |
 | :--- | :--- | :--- |
-| Port impedance Re{*Z*(*f*)} | 109.8–128.6 Ω (≥ 104.3 Ω loaded) | 1 kHz–20 MHz, 105 full-RC PVT/state points |
-| Net stored power | 2.12 mW (2.17 mW gross, 48.5% branch eff.) | 2 V dominant, $V_S = 1.18$ V ($1.70\times$ net / $1.74\times$ gross vs. load-compatible passive) |
+| Port impedance Re{Z(f)} | 109.8–128.6 Ω (≥ 104.3 Ω loaded) | 1 kHz–20 MHz, 105 full-RC PVT/state points |
+| Net stored power | 2.12 mW (2.17 mW gross, 48.5% branch eff.) | 2 V dominant, <i>V</i><sub>S</sub> = 1.18 V (1.70× net / 1.74× gross vs. load-compatible passive) |
 | Cold-start / continuous-silence hold | 79.0 ms / 3.54 ms | Empty 4.7 µF store, 1 Mbit/s, 3.8% min dominant share |
 | Blind weak-line grading | 17 / 18 graded correctly (6 ungraded) | 24 random post-freeze weak lines across 3 transceivers, 2–25 m cables |
 | Opposite-grade error | 0 / 400 (< 0.75% 95% upper bound) | 4 × 100 post-layout Monte Carlo at temperature extremes |
@@ -39,8 +39,8 @@ To respect third-party licenses, proprietary vendor models and PDK libraries are
 ## Licensing
 
 - **Hardware designs, layouts, netlists, and RTL (`layouts/`, `netlists/`, `rtl/`)**: Licensed under the **Apache License 2.0** (see `LICENSE`).
-- **Simulation datasets and figures (`data/`, `figures/`)**: Licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)** (see `LICENSE-DATA`).
+- **Simulation datasets and figures (`data/`, `figures/`)**: Licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)** (see `data/LICENSE`).
 
 ## Citation
 
-If you use these layouts, netlists, or simulation records, please cite the accompanying manuscript and the archived Zenodo dataset DOI (to be updated upon release).
+If you use these layouts, netlists, or simulation records, please cite the accompanying manuscript and the archived Zenodo dataset (DOI: [10.5281/zenodo.25519761](https://doi.org/10.5281/zenodo.25519761)).
